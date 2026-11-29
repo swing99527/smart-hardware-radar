@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-11-28T01:49:42.786240Z",
+  "generated_at": "2026-11-29T00:18:32.650400Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 537,
+      "signal_count": 538,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -298,6 +298,7 @@
         "S1642",
         "S1644",
         "S1646",
+        "S1648",
         "S167",
         "S169",
         "S172",
@@ -942,7 +943,7 @@
       "evidence_score": 80,
       "source_mix": {
         "community": 5,
-        "media": 15,
+        "media": 16,
         "product_launch": 1,
         "crowdfunding": 1
       },
@@ -959,7 +960,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 37,
+      "signal_count": 38,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -979,6 +980,7 @@
         "S1436",
         "S1485",
         "S1531",
+        "S1651",
         "S166",
         "S236",
         "S246",
@@ -1573,7 +1575,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 759,
+      "signal_count": 763,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1957,7 +1959,11 @@
         "S1643",
         "S1645",
         "S1647",
+        "S1649",
         "S165",
+        "S1650",
+        "S1652",
+        "S1653",
         "S170",
         "S173",
         "S176",
