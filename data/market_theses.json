@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-11-30T01:11:59.695556Z",
+  "generated_at": "2026-12-01T08:53:05.986579Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 540,
+      "signal_count": 543,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -301,6 +301,9 @@
         "S1648",
         "S1654",
         "S1655",
+        "S1661",
+        "S1663",
+        "S1667",
         "S167",
         "S169",
         "S172",
@@ -666,8 +669,8 @@
       "evidence_status": "Validated",
       "evidence_score": 80,
       "source_mix": {
+        "crowdfunding": 2,
         "community": 4,
-        "crowdfunding": 1,
         "developer": 1,
         "media": 2,
         "product_reference": 1
@@ -683,6 +686,7 @@
         "Indiegogo Geek Productivity Hardware",
         "Keychron",
         "Kickstarter Geek Productivity Hardware",
+        "Kickstarter Tech",
         "Loupedeck",
         "Naya",
         "Reddit Geek Productivity Hardware Search",
@@ -694,7 +698,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 173,
+      "signal_count": 174,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -790,6 +794,7 @@
         "S1639",
         "S1641",
         "S1657",
+        "S1665",
         "S168",
         "S171",
         "S185",
@@ -875,6 +880,14 @@
       ],
       "top_signals": [
         {
+          "id": "S1665",
+          "source_name": "Kickstarter Tech",
+          "source_type": "crowdfunding",
+          "source_title": "CYBERBOARD AI: AI Mechanical Keyboard with Voice Control by Angry Miao",
+          "source_url": "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control",
+          "signal_strength": 2.6
+        },
+        {
           "id": "S1420",
           "source_name": "Reddit r/MechanicalKeyboards",
           "source_type": "community",
@@ -904,14 +917,6 @@
           "source_type": "developer",
           "source_title": "zmkfirmware/zmk - ZMK Firmware Repository",
           "source_url": "https://github.com/zmkfirmware/zmk",
-          "signal_strength": 2.2
-        },
-        {
-          "id": "S138",
-          "source_name": "GitHub Programmable Keyboard Firmware",
-          "source_type": "developer",
-          "source_title": "qmk/qmk_toolbox - A Toolbox companion for QMK Firmware",
-          "source_url": "https://github.com/qmk/qmk_toolbox",
           "signal_strength": 2.2
         }
       ],
@@ -1567,7 +1572,7 @@
       "evidence_score": 70,
       "source_mix": {
         "developer": 2,
-        "community": 3,
+        "community": 4,
         "media": 2
       },
       "source_names": [
@@ -1578,7 +1583,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 766,
+      "signal_count": 771,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1970,6 +1975,11 @@
         "S1656",
         "S1658",
         "S1659",
+        "S1660",
+        "S1662",
+        "S1664",
+        "S1666",
+        "S1668",
         "S170",
         "S173",
         "S176",
@@ -2376,20 +2386,20 @@
           "signal_strength": 2.6
         },
         {
+          "id": "S1666",
+          "source_name": "Hacker News Show",
+          "source_type": "community",
+          "source_title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+          "source_url": "https://github.com/satviksinha/dictate",
+          "signal_strength": 1.35
+        },
+        {
           "id": "S1261",
           "source_name": "Hacker News Show",
           "source_type": "community",
           "source_title": "Show HN: Parrot – Open-Source Smart Meeting Recorder with Co-Pilot on Mac",
           "source_url": "https://openparrot.app",
           "signal_strength": 1.9
-        },
-        {
-          "id": "S002",
-          "source_name": "TechCrunch Hardware",
-          "source_type": "media",
-          "source_title": "SpeakON’s dictation device is a good idea marred by platform limitations",
-          "source_url": "https://techcrunch.com/2026/04/26/speakons-dictation-device-is-a-good-idea-marred-by-platform-limitations/",
-          "signal_strength": 0.75
         }
       ],
       "missing_evidence": [
