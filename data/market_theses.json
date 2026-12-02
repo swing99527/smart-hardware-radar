@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-01T08:53:05.986579Z",
+  "generated_at": "2026-12-02T15:31:18.763697Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 543,
+      "signal_count": 546,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -305,6 +305,9 @@
         "S1663",
         "S1667",
         "S167",
+        "S1670",
+        "S1672",
+        "S1675",
         "S169",
         "S172",
         "S174",
@@ -669,8 +672,8 @@
       "evidence_status": "Validated",
       "evidence_score": 80,
       "source_mix": {
-        "crowdfunding": 2,
         "community": 4,
+        "crowdfunding": 2,
         "developer": 1,
         "media": 2,
         "product_reference": 1
@@ -880,14 +883,6 @@
       ],
       "top_signals": [
         {
-          "id": "S1665",
-          "source_name": "Kickstarter Tech",
-          "source_type": "crowdfunding",
-          "source_title": "CYBERBOARD AI: AI Mechanical Keyboard with Voice Control by Angry Miao",
-          "source_url": "https://www.kickstarter.com/projects/angrymiao/cyberboard-ai-ai-mechanical-keyboard-with-voice-control",
-          "signal_strength": 2.6
-        },
-        {
           "id": "S1420",
           "source_name": "Reddit r/MechanicalKeyboards",
           "source_type": "community",
@@ -917,6 +912,14 @@
           "source_type": "developer",
           "source_title": "zmkfirmware/zmk - ZMK Firmware Repository",
           "source_url": "https://github.com/zmkfirmware/zmk",
+          "signal_strength": 2.2
+        },
+        {
+          "id": "S138",
+          "source_name": "GitHub Programmable Keyboard Firmware",
+          "source_type": "developer",
+          "source_title": "qmk/qmk_toolbox - A Toolbox companion for QMK Firmware",
+          "source_url": "https://github.com/qmk/qmk_toolbox",
           "signal_strength": 2.2
         }
       ],
@@ -1211,8 +1214,8 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 16,
-      "trend_key": "wireless headphones",
+      "signal_count": 17,
+      "trend_key": "smart lighting",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
       "evidence_signal_ids": [
@@ -1225,6 +1228,7 @@
         "S1408",
         "S1594",
         "S160",
+        "S1674",
         "S223",
         "S253",
         "S376",
@@ -1241,6 +1245,14 @@
           "source_title": "Best smart lighting recommendations for kitchen under-cabinet lights and indirect cove lighting?",
           "source_url": "https://www.reddit.com/r/smarthome/comments/1tzlpfp/best_smart_lighting_recommendations_for_kitchen/",
           "signal_strength": 2.75
+        },
+        {
+          "id": "S1674",
+          "source_name": "Reddit r/smarthome",
+          "source_type": "community",
+          "source_title": "Any recommendations for smart lighting in the bathroom?",
+          "source_url": "https://www.reddit.com/r/smarthome/comments/1y7i8i1/any_recommendations_for_smart_lighting_in_the/",
+          "signal_strength": 2.05
         },
         {
           "id": "S1020",
@@ -1264,14 +1276,6 @@
           "source_type": "media",
           "source_title": "4 Common Problems With Wireless Headphones (And How To Fix Them)",
           "source_url": "https://www.slashgear.com/2191265/wireless-headphones-common-problems/",
-          "signal_strength": 0.75
-        },
-        {
-          "id": "S1237",
-          "source_name": "Yanko Design",
-          "source_type": "media",
-          "source_title": "iFi Audio UP Play Max lets you enjoy high-end wireless headphones in lossless when connected to iPhone",
-          "source_url": "https://www.yankodesign.com/2026/09/28/ifi-audio-up-play-max-lets-you-enjoy-high-end-wireless-headphones-in-lossless-when-connected-to-iphone/?utm_source=rss&utm_medium=rss&utm_campaign=ifi-audio-up-play-max-lets-you-enjoy-high-end-wireless-headphones-in-lossless-when-connected-to-iphone",
           "signal_strength": 0.75
         }
       ],
@@ -1583,7 +1587,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 771,
+      "signal_count": 775,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1980,6 +1984,10 @@
         "S1664",
         "S1666",
         "S1668",
+        "S1669",
+        "S1671",
+        "S1673",
+        "S1676",
         "S170",
         "S173",
         "S176",
@@ -2386,20 +2394,20 @@
           "signal_strength": 2.6
         },
         {
-          "id": "S1666",
-          "source_name": "Hacker News Show",
-          "source_type": "community",
-          "source_title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
-          "source_url": "https://github.com/satviksinha/dictate",
-          "signal_strength": 1.35
-        },
-        {
           "id": "S1261",
           "source_name": "Hacker News Show",
           "source_type": "community",
           "source_title": "Show HN: Parrot – Open-Source Smart Meeting Recorder with Co-Pilot on Mac",
           "source_url": "https://openparrot.app",
           "signal_strength": 1.9
+        },
+        {
+          "id": "S002",
+          "source_name": "TechCrunch Hardware",
+          "source_type": "media",
+          "source_title": "SpeakON’s dictation device is a good idea marred by platform limitations",
+          "source_url": "https://techcrunch.com/2026/04/26/speakons-dictation-device-is-a-good-idea-marred-by-platform-limitations/",
+          "signal_strength": 0.75
         }
       ],
       "missing_evidence": [
