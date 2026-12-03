@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-02T15:31:18.763697Z",
+  "generated_at": "2026-12-03T20:06:18.907148Z",
   "clusters": [
     {
       "trend_key": "watch:ai_camera_node",
@@ -17,7 +17,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 646,
+      "seen_count_total": 649,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -27,7 +27,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -95,12 +95,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 345,
+      "seen_count_total": 347,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -202,7 +202,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2753,
+      "seen_count_total": 2765,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -210,7 +210,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -319,7 +319,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 651,
+      "seen_count_total": 654,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -327,7 +327,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -445,7 +445,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 646,
+      "seen_count_total": 649,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -454,7 +454,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -623,13 +623,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 178,
+      "seen_count_total": 179,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -822,7 +822,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 1.0,
+      "velocity_7run_delta": 0.86,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1126,7 +1126,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 500,
+      "signal_count": 503,
       "source_types": [
         "community",
         "developer",
@@ -1140,18 +1140,19 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.35,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1583,
+      "seen_count_total": 1591,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
         "big_tech_peripherals",
+        "geek_ai_productivity_hardware",
         "github_ai_projects",
         "hardware_intersections",
         "openclaw_hardware_bridge",
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -1652,7 +1653,10 @@
         "S1667",
         "S1670",
         "S1672",
-        "S1675"
+        "S1675",
+        "S1678",
+        "S1681",
+        "S1683"
       ],
       "top_signals": [
         {
@@ -1696,7 +1700,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 8.57,
+      "velocity_7run_delta": 9.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1716,13 +1720,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.33,
       "max_signal_strength": 2.9,
-      "seen_count_total": 11,
+      "seen_count_total": 12,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S078",
         "S106",
@@ -1772,7 +1776,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 0.71,
+      "velocity_7run_delta": 0.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1912,7 +1916,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 761,
+      "signal_count": 766,
       "source_types": [
         "community",
         "developer",
@@ -1926,7 +1930,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.15,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1391,
+      "seen_count_total": 1398,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -1940,7 +1944,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -2702,7 +2706,12 @@
         "S1669",
         "S1671",
         "S1673",
-        "S1676"
+        "S1676",
+        "S1677",
+        "S1679",
+        "S1680",
+        "S1682",
+        "S1684"
       ],
       "top_signals": [
         {
@@ -2746,7 +2755,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 14.57,
+      "velocity_7run_delta": 16.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2850,7 +2859,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.11,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4572,
+      "seen_count_total": 4594,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -2860,7 +2869,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -3073,7 +3082,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 1.43,
+      "velocity_7run_delta": 1.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -3128,12 +3137,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 11,
+      "seen_count_total": 12,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-02T15:31:18.763697Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
         "S1605"
       ],
@@ -4664,7 +4673,7 @@
           "signal_strength": 1.3
         }
       ],
-      "velocity_7run_delta": 0.14,
+      "velocity_7run_delta": 0.0,
       "trend_status": "Noise",
       "trend_reason": "media_only_awareness"
     },
@@ -6052,22 +6061,24 @@
       "trend_key": "ai earbuds",
       "name": "AI Earbuds",
       "name_zh": null,
-      "signal_count": 1,
+      "signal_count": 2,
       "source_types": [
         "media"
       ],
       "source_names": [
+        "Engadget",
         "Yanko Design"
       ],
       "has_behavior_source": false,
       "avg_signal_strength": 0.75,
       "max_signal_strength": 0.75,
-      "seen_count_total": 1,
+      "seen_count_total": 2,
       "matched_watch_topics": [],
       "first_seen_at": "2026-08-29T21:34:06.329729Z",
-      "last_seen_at": "2026-08-29T21:34:06.329729Z",
+      "last_seen_at": "2026-12-03T20:06:18.907148Z",
       "evidence_signal_ids": [
-        "S1040"
+        "S1040",
+        "S1685"
       ],
       "top_signals": [
         {
@@ -6077,9 +6088,17 @@
           "source_title": "Plaud One AI Earbuds remember and summarize your conversations so you can focus on the work",
           "source_url": "https://www.yankodesign.com/2026/08/29/plaud-one-ai-earbuds-remember-and-summarize-your-conversations-so-you-can-focus-on-the-work/?utm_source=rss&utm_medium=rss&utm_campaign=plaud-one-ai-earbuds-remember-and-summarize-your-conversations-so-you-can-focus-on-the-work",
           "signal_strength": 0.75
+        },
+        {
+          "id": "S1685",
+          "source_name": "Engadget",
+          "source_type": "media",
+          "source_title": "Plaud One review: AI earbuds (almost) done right",
+          "source_url": "https://www.engadget.com/2331559/plaud-one-review/",
+          "signal_strength": 0.75
         }
       ],
-      "velocity_7run_delta": 0.0,
+      "velocity_7run_delta": 1.0,
       "trend_status": "Noise",
       "trend_reason": "media_only_awareness"
     },

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-02T15:31:18.763697Z",
+  "generated_at": "2026-12-03T20:06:18.907148Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 546,
+      "signal_count": 549,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -308,6 +308,9 @@
         "S1670",
         "S1672",
         "S1675",
+        "S1678",
+        "S1681",
+        "S1683",
         "S169",
         "S172",
         "S174",
@@ -1206,6 +1209,7 @@
       },
       "source_names": [
         "36氪",
+        "Engadget",
         "Product Hunt",
         "Reddit r/gadgets",
         "Reddit r/smarthome",
@@ -1214,7 +1218,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 17,
+      "signal_count": 18,
       "trend_key": "smart lighting",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1229,6 +1233,7 @@
         "S1594",
         "S160",
         "S1674",
+        "S1685",
         "S223",
         "S253",
         "S376",
@@ -1587,7 +1592,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 775,
+      "signal_count": 780,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1988,6 +1993,11 @@
         "S1671",
         "S1673",
         "S1676",
+        "S1677",
+        "S1679",
+        "S1680",
+        "S1682",
+        "S1684",
         "S170",
         "S173",
         "S176",
