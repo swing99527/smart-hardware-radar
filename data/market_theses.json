@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-03T20:06:18.907148Z",
+  "generated_at": "2026-12-05T01:38:09.453445Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 549,
+      "signal_count": 551,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -311,7 +311,9 @@
         "S1678",
         "S1681",
         "S1683",
+        "S1687",
         "S169",
+        "S1691",
         "S172",
         "S174",
         "S175",
@@ -704,7 +706,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 174,
+      "signal_count": 176,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -802,6 +804,8 @@
         "S1657",
         "S1665",
         "S168",
+        "S1686",
+        "S1689",
         "S171",
         "S185",
         "S188",
@@ -956,9 +960,9 @@
       "evidence_status": "Validated",
       "evidence_score": 80,
       "source_mix": {
+        "product_launch": 2,
         "community": 5,
         "media": 16,
-        "product_launch": 1,
         "crowdfunding": 1
       },
       "source_names": [
@@ -974,7 +978,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 38,
+      "signal_count": 40,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -996,6 +1000,8 @@
         "S1531",
         "S1651",
         "S166",
+        "S1693",
+        "S1696",
         "S236",
         "S246",
         "S293",
@@ -1019,6 +1025,14 @@
         "S879"
       ],
       "top_signals": [
+        {
+          "id": "S1696",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "Google Search Console AI Insights",
+          "source_url": "https://www.producthunt.com/products/google",
+          "signal_strength": 2.45
+        },
         {
           "id": "S586",
           "source_name": "Reddit r/gadgets",
@@ -1050,14 +1064,6 @@
           "source_title": "Google unveils Whoop-like screenless Fitbit Air",
           "source_url": "https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/",
           "signal_strength": 0.9
-        },
-        {
-          "id": "S410",
-          "source_name": "SlashGear",
-          "source_type": "media",
-          "source_title": "5 Cheaper Alternatives To The Whoop Fitness Tracker",
-          "source_url": "https://www.slashgear.com/2185465/cheaper-alternatives-whoop-fitness-tracker/",
-          "signal_strength": 0.75
         }
       ],
       "missing_evidence": [
@@ -1592,7 +1598,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 780,
+      "signal_count": 785,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1998,6 +2004,11 @@
         "S1680",
         "S1682",
         "S1684",
+        "S1688",
+        "S1690",
+        "S1692",
+        "S1694",
+        "S1695",
         "S170",
         "S173",
         "S176",

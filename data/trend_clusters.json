@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-03T20:06:18.907148Z",
+  "generated_at": "2026-12-05T01:38:09.453445Z",
   "clusters": [
     {
       "trend_key": "watch:ai_camera_node",
@@ -17,7 +17,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 649,
+      "seen_count_total": 652,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -27,7 +27,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -95,12 +95,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 347,
+      "seen_count_total": 349,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -202,7 +202,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2765,
+      "seen_count_total": 2777,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -210,7 +210,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -305,6 +305,43 @@
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
     {
+      "trend_key": "console ai",
+      "name": "Console AI",
+      "name_zh": null,
+      "signal_count": 1,
+      "source_types": [
+        "product_launch"
+      ],
+      "source_names": [
+        "Product Hunt"
+      ],
+      "has_behavior_source": true,
+      "avg_signal_strength": 2.45,
+      "max_signal_strength": 2.45,
+      "seen_count_total": 1,
+      "matched_watch_topics": [
+        "big_tech_peripherals"
+      ],
+      "first_seen_at": "2026-12-05T01:38:09.453445Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
+      "evidence_signal_ids": [
+        "S1696"
+      ],
+      "top_signals": [
+        {
+          "id": "S1696",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "Google Search Console AI Insights",
+          "source_url": "https://www.producthunt.com/products/google",
+          "signal_strength": 2.45
+        }
+      ],
+      "velocity_7run_delta": 1,
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation"
+    },
+    {
       "trend_key": "watch:robot_agent_kit",
       "name": "Robot Agent Kit",
       "name_zh": null,
@@ -319,7 +356,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 654,
+      "seen_count_total": 657,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -327,7 +364,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -445,7 +482,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 649,
+      "seen_count_total": 652,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -454,7 +491,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -623,13 +660,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 179,
+      "seen_count_total": 180,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -822,7 +859,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 0.86,
+      "velocity_7run_delta": 0.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1126,7 +1163,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 503,
+      "signal_count": 505,
       "source_types": [
         "community",
         "developer",
@@ -1140,7 +1177,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.35,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1591,
+      "seen_count_total": 1599,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -1152,7 +1189,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -1656,7 +1693,9 @@
         "S1675",
         "S1678",
         "S1681",
-        "S1683"
+        "S1683",
+        "S1687",
+        "S1691"
       ],
       "top_signals": [
         {
@@ -1700,7 +1739,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 9.71,
+      "velocity_7run_delta": 9.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1776,7 +1815,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 0.57,
+      "velocity_7run_delta": 0.43,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1833,7 +1872,7 @@
       "trend_key": "gaming monitor",
       "name": "Gaming Monitor",
       "name_zh": null,
-      "signal_count": 10,
+      "signal_count": 11,
       "source_types": [
         "community",
         "media"
@@ -1844,16 +1883,16 @@
         "The Verge"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.23,
+      "avg_signal_strength": 1.21,
       "max_signal_strength": 3.05,
-      "seen_count_total": 27,
+      "seen_count_total": 28,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "big_tech_peripherals",
         "github_ai_projects"
       ],
       "first_seen_at": "2026-05-01T15:36:43.010443Z",
-      "last_seen_at": "2026-11-10T01:56:13.416498Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S011",
         "S293",
@@ -1864,7 +1903,8 @@
         "S796",
         "S1057",
         "S1360",
-        "S1531"
+        "S1531",
+        "S1693"
       ],
       "top_signals": [
         {
@@ -1892,19 +1932,87 @@
           "signal_strength": 1.05
         },
         {
+          "id": "S1693",
+          "source_name": "Engadget",
+          "source_type": "media",
+          "source_title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+          "source_url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+          "signal_strength": 1.05
+        },
+        {
           "id": "S011",
           "source_name": "Engadget",
           "source_type": "media",
           "source_title": "LG's UltraGear evo 5K gaming monitor is available to pre-order",
           "source_url": "https://www.engadget.com/2161419/lgs-ultragear-evo-5k-gaming-monitor-is-available-to-pre-order/",
           "signal_strength": 0.9
+        }
+      ],
+      "velocity_7run_delta": 1.0,
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation"
+    },
+    {
+      "trend_key": "health tracker",
+      "name": "Health Tracker",
+      "name_zh": null,
+      "signal_count": 4,
+      "source_types": [
+        "crowdfunding",
+        "media"
+      ],
+      "source_names": [
+        "Gizmodo",
+        "Kickstarter Tech",
+        "TechCrunch Hardware",
+        "Yanko Design"
+      ],
+      "has_behavior_source": true,
+      "avg_signal_strength": 1.15,
+      "max_signal_strength": 2.2,
+      "seen_count_total": 14,
+      "matched_watch_topics": [
+        "big_tech_peripherals"
+      ],
+      "first_seen_at": "2026-09-21T22:31:38.931754Z",
+      "last_seen_at": "2026-10-28T23:02:16.135232Z",
+      "evidence_signal_ids": [
+        "S1200",
+        "S1255",
+        "S1345",
+        "S1436"
+      ],
+      "top_signals": [
+        {
+          "id": "S1436",
+          "source_name": "Kickstarter Tech",
+          "source_type": "crowdfunding",
+          "source_title": "Azume One: Turn Any Watch Into a Health Tracker by Azume",
+          "source_url": "https://www.kickstarter.com/projects/azume/azume-one-turn-any-watch-into-a-health-tracker",
+          "signal_strength": 2.2
         },
         {
-          "id": "S403",
-          "source_name": "The Verge",
+          "id": "S1200",
+          "source_name": "Yanko Design",
           "source_type": "media",
-          "source_title": "Sony’s new fight stick and gaming monitor launch in August",
-          "source_url": "https://www.theverge.com/games/941031/sony-playstation-flexstrike-fight-stick-gaming-monitor-pulse-elevate-speakers-launch-date-price",
+          "source_title": "Apple may launch a “Watch Air” screen-less health tracker to compete with Whoop and Fitbit Air",
+          "source_url": "https://www.yankodesign.com/2026/09/21/apple-may-launch-a-watch-air-screen-less-health-tracker-to-compete-with-whoop-and-fitbit-air/?utm_source=rss&utm_medium=rss&utm_campaign=apple-may-launch-a-watch-air-screen-less-health-tracker-to-compete-with-whoop-and-fitbit-air",
+          "signal_strength": 0.9
+        },
+        {
+          "id": "S1255",
+          "source_name": "Gizmodo",
+          "source_type": "media",
+          "source_title": "Qalo’s Screenless Health Tracker Has a Smart Ring Companion, Too - Gizmodo",
+          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96U3NvMzd5VkVBcUpZVjNMZi1COEJHVFU0VGVHeHNaaTJvT2QyUlpTcjZmVkdjQlZ4NjJfY3A1S2pNTms1b2ktX0N2SklZS3ROSDA0TTI5MjIzZFhTdmtRMjFBbjhUOE1tMEE?oc=5",
+          "signal_strength": 0.75
+        },
+        {
+          "id": "S1345",
+          "source_name": "TechCrunch Hardware",
+          "source_type": "media",
+          "source_title": "Hiyd is a health tracker that attaches to the watch you already wear",
+          "source_url": "https://techcrunch.com/2026/10/14/hiyd-is-a-health-tracker-that-attaches-to-the-watch-you-already-wear/",
           "signal_strength": 0.75
         }
       ],
@@ -1916,7 +2024,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 766,
+      "signal_count": 771,
       "source_types": [
         "community",
         "developer",
@@ -1928,9 +2036,9 @@
         "Reddit Agentic Edge Hardware Search"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.15,
+      "avg_signal_strength": 1.14,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1398,
+      "seen_count_total": 1405,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -1938,13 +2046,15 @@
         "ai_model_peripherals",
         "ai_recorder",
         "big_tech_peripherals",
+        "geek_ai_productivity_hardware",
         "github_ai_projects",
         "hardware_intersections",
         "local_ai_box",
-        "robot_agent_kit"
+        "robot_agent_kit",
+        "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -2711,7 +2821,12 @@
         "S1679",
         "S1680",
         "S1682",
-        "S1684"
+        "S1684",
+        "S1688",
+        "S1690",
+        "S1692",
+        "S1694",
+        "S1695"
       ],
       "top_signals": [
         {
@@ -2755,75 +2870,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 16.0,
-      "trend_status": "Warming",
-      "trend_reason": "behavior_signal_needs_more_confirmation"
-    },
-    {
-      "trend_key": "health tracker",
-      "name": "Health Tracker",
-      "name_zh": null,
-      "signal_count": 4,
-      "source_types": [
-        "crowdfunding",
-        "media"
-      ],
-      "source_names": [
-        "Gizmodo",
-        "Kickstarter Tech",
-        "TechCrunch Hardware",
-        "Yanko Design"
-      ],
-      "has_behavior_source": true,
-      "avg_signal_strength": 1.15,
-      "max_signal_strength": 2.2,
-      "seen_count_total": 14,
-      "matched_watch_topics": [
-        "big_tech_peripherals"
-      ],
-      "first_seen_at": "2026-09-21T22:31:38.931754Z",
-      "last_seen_at": "2026-10-28T23:02:16.135232Z",
-      "evidence_signal_ids": [
-        "S1200",
-        "S1255",
-        "S1345",
-        "S1436"
-      ],
-      "top_signals": [
-        {
-          "id": "S1436",
-          "source_name": "Kickstarter Tech",
-          "source_type": "crowdfunding",
-          "source_title": "Azume One: Turn Any Watch Into a Health Tracker by Azume",
-          "source_url": "https://www.kickstarter.com/projects/azume/azume-one-turn-any-watch-into-a-health-tracker",
-          "signal_strength": 2.2
-        },
-        {
-          "id": "S1200",
-          "source_name": "Yanko Design",
-          "source_type": "media",
-          "source_title": "Apple may launch a “Watch Air” screen-less health tracker to compete with Whoop and Fitbit Air",
-          "source_url": "https://www.yankodesign.com/2026/09/21/apple-may-launch-a-watch-air-screen-less-health-tracker-to-compete-with-whoop-and-fitbit-air/?utm_source=rss&utm_medium=rss&utm_campaign=apple-may-launch-a-watch-air-screen-less-health-tracker-to-compete-with-whoop-and-fitbit-air",
-          "signal_strength": 0.9
-        },
-        {
-          "id": "S1255",
-          "source_name": "Gizmodo",
-          "source_type": "media",
-          "source_title": "Qalo’s Screenless Health Tracker Has a Smart Ring Companion, Too - Gizmodo",
-          "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96U3NvMzd5VkVBcUpZVjNMZi1COEJHVFU0VGVHeHNaaTJvT2QyUlpTcjZmVkdjQlZ4NjJfY3A1S2pNTms1b2ktX0N2SklZS3ROSDA0TTI5MjIzZFhTdmtRMjFBbjhUOE1tMEE?oc=5",
-          "signal_strength": 0.75
-        },
-        {
-          "id": "S1345",
-          "source_name": "TechCrunch Hardware",
-          "source_type": "media",
-          "source_title": "Hiyd is a health tracker that attaches to the watch you already wear",
-          "source_url": "https://techcrunch.com/2026/10/14/hiyd-is-a-health-tracker-that-attaches-to-the-watch-you-already-wear/",
-          "signal_strength": 0.75
-        }
-      ],
-      "velocity_7run_delta": 0.0,
+      "velocity_7run_delta": 17.29,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2831,7 +2878,7 @@
       "trend_key": "watch:geek_ai_productivity_hardware",
       "name": "Geek AI Productivity Hardware",
       "name_zh": null,
-      "signal_count": 168,
+      "signal_count": 170,
       "source_types": [
         "community",
         "crowdfunding",
@@ -2857,9 +2904,9 @@
         "ZSA Moonlander"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.11,
+      "avg_signal_strength": 1.1,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4594,
+      "seen_count_total": 4617,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -2869,7 +2916,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -3038,7 +3085,9 @@
         "S1627",
         "S1639",
         "S1641",
-        "S1657"
+        "S1657",
+        "S1686",
+        "S1689"
       ],
       "top_signals": [
         {
@@ -3082,7 +3131,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 1.0,
+      "velocity_7run_delta": 2.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -3137,12 +3186,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 12,
+      "seen_count_total": 13,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-03T20:06:18.907148Z",
+      "last_seen_at": "2026-12-05T01:38:09.453445Z",
       "evidence_signal_ids": [
         "S1605"
       ],
@@ -6098,7 +6147,7 @@
           "signal_strength": 0.75
         }
       ],
-      "velocity_7run_delta": 1.0,
+      "velocity_7run_delta": 0.86,
       "trend_status": "Noise",
       "trend_reason": "media_only_awareness"
     },
