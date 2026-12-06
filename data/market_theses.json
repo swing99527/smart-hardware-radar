@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-05T01:38:09.453445Z",
+  "generated_at": "2026-12-06T00:49:33.499236Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 551,
+      "signal_count": 554,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -314,6 +314,9 @@
         "S1687",
         "S169",
         "S1691",
+        "S1697",
+        "S1701",
+        "S1703",
         "S172",
         "S174",
         "S175",
@@ -706,7 +709,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 176,
+      "signal_count": 177,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -806,6 +809,7 @@
         "S168",
         "S1686",
         "S1689",
+        "S1699",
         "S171",
         "S185",
         "S188",
@@ -960,9 +964,9 @@
       "evidence_status": "Validated",
       "evidence_score": 80,
       "source_mix": {
-        "product_launch": 2,
         "community": 5,
         "media": 16,
+        "product_launch": 2,
         "crowdfunding": 1
       },
       "source_names": [
@@ -1026,14 +1030,6 @@
       ],
       "top_signals": [
         {
-          "id": "S1696",
-          "source_name": "Product Hunt",
-          "source_type": "product_launch",
-          "source_title": "Google Search Console AI Insights",
-          "source_url": "https://www.producthunt.com/products/google",
-          "signal_strength": 2.45
-        },
-        {
           "id": "S586",
           "source_name": "Reddit r/gadgets",
           "source_type": "community",
@@ -1064,6 +1060,14 @@
           "source_title": "Google unveils Whoop-like screenless Fitbit Air",
           "source_url": "https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/",
           "signal_strength": 0.9
+        },
+        {
+          "id": "S410",
+          "source_name": "SlashGear",
+          "source_type": "media",
+          "source_title": "5 Cheaper Alternatives To The Whoop Fitness Tracker",
+          "source_url": "https://www.slashgear.com/2185465/cheaper-alternatives-whoop-fitness-tracker/",
+          "signal_strength": 0.75
         }
       ],
       "missing_evidence": [
@@ -1598,7 +1602,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 785,
+      "signal_count": 789,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2009,7 +2013,11 @@
         "S1692",
         "S1694",
         "S1695",
+        "S1698",
         "S170",
+        "S1700",
+        "S1702",
+        "S1704",
         "S173",
         "S176",
         "S178",
@@ -2402,7 +2410,7 @@
           "id": "S1375",
           "source_name": "GitHub AI Recorder Device",
           "source_type": "developer",
-          "source_title": "Evil0ctal/Douyin_TikTok_Download_API - 🚀 自托管的抖音、TikTok、B 站数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok, Douyin & Bilibili scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+          "source_title": "Evil0ctal/Douyin_TikTok_Download_API - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
           "source_url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
           "signal_strength": 3.45
         },
