@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-06T00:49:33.499236Z",
+  "generated_at": "2026-12-07T01:03:54.322461Z",
   "theses": [
     {
       "id": "M001",
@@ -709,7 +709,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 177,
+      "signal_count": 179,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -810,6 +810,8 @@
         "S1686",
         "S1689",
         "S1699",
+        "S1707",
+        "S1709",
         "S171",
         "S185",
         "S188",
@@ -1602,7 +1604,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 789,
+      "signal_count": 793,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2018,6 +2020,10 @@
         "S1700",
         "S1702",
         "S1704",
+        "S1705",
+        "S1706",
+        "S1708",
+        "S1710",
         "S173",
         "S176",
         "S178",
