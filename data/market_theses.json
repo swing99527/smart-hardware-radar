@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-08T06:22:52.976452Z",
+  "generated_at": "2026-12-09T04:01:51.083904Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 558,
+      "signal_count": 560,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -322,6 +322,8 @@
         "S1717",
         "S1719",
         "S172",
+        "S1722",
+        "S1725",
         "S174",
         "S175",
         "S177",
@@ -713,7 +715,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 180,
+      "signal_count": 181,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -818,6 +820,7 @@
         "S1709",
         "S171",
         "S1714",
+        "S1720",
         "S185",
         "S188",
         "S191",
@@ -972,7 +975,7 @@
       "evidence_score": 80,
       "source_mix": {
         "community": 5,
-        "media": 16,
+        "media": 17,
         "product_launch": 2,
         "crowdfunding": 1
       },
@@ -989,7 +992,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 40,
+      "signal_count": 41,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1013,6 +1016,7 @@
         "S166",
         "S1693",
         "S1696",
+        "S1721",
         "S236",
         "S246",
         "S293",
@@ -1609,7 +1613,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 797,
+      "signal_count": 800,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2033,6 +2037,9 @@
         "S1713",
         "S1716",
         "S1718",
+        "S1723",
+        "S1724",
+        "S1726",
         "S173",
         "S176",
         "S178",
