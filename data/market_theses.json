@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-10T08:07:53.900014Z",
+  "generated_at": "2026-12-11T09:37:20.140989Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 562,
+      "signal_count": 565,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -326,7 +326,10 @@
         "S1725",
         "S1727",
         "S1730",
+        "S1736",
         "S174",
+        "S1740",
+        "S1743",
         "S175",
         "S177",
         "S179",
@@ -717,7 +720,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 183,
+      "signal_count": 184,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -825,6 +828,7 @@
         "S1720",
         "S1729",
         "S1732",
+        "S1739",
         "S185",
         "S188",
         "S191",
@@ -996,7 +1000,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 41,
+      "signal_count": 42,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1021,6 +1025,7 @@
         "S1693",
         "S1696",
         "S1721",
+        "S1735",
         "S236",
         "S246",
         "S293",
@@ -1061,28 +1066,28 @@
           "signal_strength": 1.3
         },
         {
-          "id": "S1212",
+          "id": "S246",
           "source_name": "Reddit r/gadgets",
           "source_type": "community",
-          "source_title": "Apple is reportedly working on a screenless fitness tracker",
-          "source_url": "https://www.reddit.com/r/gadgets/comments/1wo6y4g/apple_is_reportedly_working_on_a_screenless/",
+          "source_title": "Leaked images show Microsoft’s new Xbox Cloud Gaming controller",
+          "source_url": "https://www.reddit.com/r/gadgets/comments/1tdivdj/leaked_images_show_microsofts_new_xbox_cloud/",
           "signal_strength": 2.9
         },
         {
-          "id": "S166",
-          "source_name": "TechCrunch Hardware",
-          "source_type": "media",
-          "source_title": "Google unveils Whoop-like screenless Fitbit Air",
-          "source_url": "https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/",
-          "signal_strength": 0.9
+          "id": "S140",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "Steam Controller",
+          "source_url": "https://www.producthunt.com/products/steam-machine",
+          "signal_strength": 2.3
         },
         {
-          "id": "S410",
-          "source_name": "SlashGear",
+          "id": "S236",
+          "source_name": "The Verge",
           "source_type": "media",
-          "source_title": "5 Cheaper Alternatives To The Whoop Fitness Tracker",
-          "source_url": "https://www.slashgear.com/2185465/cheaper-alternatives-whoop-fitness-tracker/",
-          "signal_strength": 0.75
+          "source_title": "Leaked images show Microsoft’s new Xbox Cloud Gaming controller",
+          "source_url": "https://www.theverge.com/news/930502/microsoft-xbox-cloud-gaming-controller-leak",
+          "signal_strength": 0.9
         }
       ],
       "missing_evidence": [
@@ -1617,7 +1622,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 803,
+      "signal_count": 810,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2048,6 +2053,13 @@
         "S173",
         "S1731",
         "S1733",
+        "S1734",
+        "S1737",
+        "S1738",
+        "S1741",
+        "S1742",
+        "S1744",
+        "S1746",
         "S176",
         "S178",
         "S182",
@@ -2867,6 +2879,67 @@
     },
     {
       "id": "M015",
+      "thesis_key": "emerging_ai_search_console",
+      "name": "AI Search Console",
+      "name_zh": "AI Search Console",
+      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
+      "hardware_form_factors": [
+        "AI Search Console"
+      ],
+      "buyer_segments": [
+        "early adopters"
+      ],
+      "evidence_status": "Watch",
+      "evidence_score": 41,
+      "source_mix": {
+        "product_launch": 1
+      },
+      "source_names": [
+        "Product Hunt"
+      ],
+      "signal_count": 2,
+      "trend_key": "ai search console",
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation",
+      "evidence_signal_ids": [
+        "S818",
+        "S1745"
+      ],
+      "top_signals": [
+        {
+          "id": "S818",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "AI Search Console",
+          "source_url": "https://www.producthunt.com/products/ai-search-console",
+          "signal_strength": 2.55
+        },
+        {
+          "id": "S1745",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "AI Search Console by Writesonic",
+          "source_url": "https://www.producthunt.com/products/writesonic-2",
+          "signal_strength": 2.55
+        }
+      ],
+      "missing_evidence": [
+        "demand_behavior",
+        "supply_chain",
+        "source_diversity"
+      ],
+      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
+      "next_validation": [
+        "reddit_pain_scan",
+        "google_trends_keyword_scan",
+        "youtube_review_query",
+        "1688_alibaba_supplier_scan",
+        "fcc_bluetooth_bom_check"
+      ],
+      "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
+    },
+    {
+      "id": "M016",
       "thesis_key": "emerging_translation_smart_glasses",
       "name": "Translation Smart Glasses",
       "name_zh": "Translation Smart Glasses",
@@ -2919,7 +2992,7 @@
       "confidence_reason": "Watch because the thesis needs Market validation, Supply chain."
     },
     {
-      "id": "M016",
+      "id": "M017",
       "thesis_key": "emerging_ai_translation_glasses",
       "name": "AI Translation Glasses",
       "name_zh": "AI Translation Glasses",
@@ -2971,7 +3044,7 @@
       "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
     },
     {
-      "id": "M017",
+      "id": "M018",
       "thesis_key": "emerging_ai_wearable",
       "name": "AI Wearable",
       "name_zh": "AI Wearable",
@@ -3023,7 +3096,7 @@
       "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
     },
     {
-      "id": "M018",
+      "id": "M019",
       "thesis_key": "emerging_ai_fridge",
       "name": "AI Fridge",
       "name_zh": "AI Fridge",
@@ -3075,7 +3148,7 @@
       "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
     },
     {
-      "id": "M019",
+      "id": "M020",
       "thesis_key": "emerging_desk_device",
       "name": "Desk Device",
       "name_zh": "Desk Device",
@@ -3126,58 +3199,6 @@
         "fcc_bluetooth_bom_check"
       ],
       "confidence_reason": "Watch because the thesis needs Market validation, Supply chain."
-    },
-    {
-      "id": "M020",
-      "thesis_key": "emerging_ai_search_console",
-      "name": "AI Search Console",
-      "name_zh": "AI Search Console",
-      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
-      "hardware_form_factors": [
-        "AI Search Console"
-      ],
-      "buyer_segments": [
-        "early adopters"
-      ],
-      "evidence_status": "Watch",
-      "evidence_score": 36,
-      "source_mix": {
-        "product_launch": 1
-      },
-      "source_names": [
-        "Product Hunt"
-      ],
-      "signal_count": 1,
-      "trend_key": "ai search console",
-      "trend_status": "Watch",
-      "trend_reason": "single_network_or_low_velocity",
-      "evidence_signal_ids": [
-        "S818"
-      ],
-      "top_signals": [
-        {
-          "id": "S818",
-          "source_name": "Product Hunt",
-          "source_type": "product_launch",
-          "source_title": "AI Search Console",
-          "source_url": "https://www.producthunt.com/products/ai-search-console",
-          "signal_strength": 2.55
-        }
-      ],
-      "missing_evidence": [
-        "demand_behavior",
-        "supply_chain",
-        "source_diversity"
-      ],
-      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
-      "next_validation": [
-        "reddit_pain_scan",
-        "google_trends_keyword_scan",
-        "youtube_review_query",
-        "1688_alibaba_supplier_scan",
-        "fcc_bluetooth_bom_check"
-      ],
-      "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
     },
     {
       "id": "M021",

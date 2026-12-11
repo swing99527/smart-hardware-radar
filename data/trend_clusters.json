@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-10T08:07:53.900014Z",
+  "generated_at": "2026-12-11T09:37:20.140989Z",
   "clusters": [
     {
       "trend_key": "watch:ai_camera_node",
@@ -17,7 +17,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 667,
+      "seen_count_total": 670,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -27,7 +27,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -95,12 +95,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 359,
+      "seen_count_total": 361,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -202,7 +202,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2837,
+      "seen_count_total": 2849,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -210,7 +210,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -305,6 +305,50 @@
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
     {
+      "trend_key": "ai search console",
+      "name": "AI Search Console",
+      "name_zh": null,
+      "signal_count": 2,
+      "source_types": [
+        "product_launch"
+      ],
+      "source_names": [
+        "Product Hunt"
+      ],
+      "has_behavior_source": true,
+      "avg_signal_strength": 2.55,
+      "max_signal_strength": 2.55,
+      "seen_count_total": 2,
+      "matched_watch_topics": [],
+      "first_seen_at": "2026-07-30T20:17:31.165146Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
+      "evidence_signal_ids": [
+        "S818",
+        "S1745"
+      ],
+      "top_signals": [
+        {
+          "id": "S818",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "AI Search Console",
+          "source_url": "https://www.producthunt.com/products/ai-search-console",
+          "signal_strength": 2.55
+        },
+        {
+          "id": "S1745",
+          "source_name": "Product Hunt",
+          "source_type": "product_launch",
+          "source_title": "AI Search Console by Writesonic",
+          "source_url": "https://www.producthunt.com/products/writesonic-2",
+          "signal_strength": 2.55
+        }
+      ],
+      "velocity_7run_delta": 1.0,
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation"
+    },
+    {
       "trend_key": "watch:robot_agent_kit",
       "name": "Robot Agent Kit",
       "name_zh": null,
@@ -319,7 +363,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 672,
+      "seen_count_total": 675,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -327,7 +371,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -445,7 +489,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 667,
+      "seen_count_total": 670,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -454,7 +498,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -623,13 +667,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 185,
+      "seen_count_total": 186,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -929,64 +973,6 @@
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
     {
-      "trend_key": "fitness tracker",
-      "name": "Fitness Tracker",
-      "name_zh": null,
-      "signal_count": 3,
-      "source_types": [
-        "community",
-        "media"
-      ],
-      "source_names": [
-        "Reddit r/gadgets",
-        "SlashGear",
-        "TechCrunch Hardware"
-      ],
-      "has_behavior_source": true,
-      "avg_signal_strength": 1.52,
-      "max_signal_strength": 2.9,
-      "seen_count_total": 12,
-      "matched_watch_topics": [
-        "big_tech_peripherals"
-      ],
-      "first_seen_at": "2026-05-07T20:19:03.009396Z",
-      "last_seen_at": "2026-09-26T21:54:51.495195Z",
-      "evidence_signal_ids": [
-        "S166",
-        "S410",
-        "S1212"
-      ],
-      "top_signals": [
-        {
-          "id": "S1212",
-          "source_name": "Reddit r/gadgets",
-          "source_type": "community",
-          "source_title": "Apple is reportedly working on a screenless fitness tracker",
-          "source_url": "https://www.reddit.com/r/gadgets/comments/1wo6y4g/apple_is_reportedly_working_on_a_screenless/",
-          "signal_strength": 2.9
-        },
-        {
-          "id": "S166",
-          "source_name": "TechCrunch Hardware",
-          "source_type": "media",
-          "source_title": "Google unveils Whoop-like screenless Fitbit Air",
-          "source_url": "https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/",
-          "signal_strength": 0.9
-        },
-        {
-          "id": "S410",
-          "source_name": "SlashGear",
-          "source_type": "media",
-          "source_title": "5 Cheaper Alternatives To The Whoop Fitness Tracker",
-          "source_url": "https://www.slashgear.com/2185465/cheaper-alternatives-whoop-fitness-tracker/",
-          "signal_strength": 0.75
-        }
-      ],
-      "velocity_7run_delta": 0.0,
-      "trend_status": "Warming",
-      "trend_reason": "behavior_signal_needs_more_confirmation"
-    },
-    {
       "trend_key": "gaming controller",
       "name": "Gaming Controller",
       "name_zh": null,
@@ -1126,7 +1112,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 515,
+      "signal_count": 518,
       "source_types": [
         "community",
         "developer",
@@ -1140,7 +1126,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.34,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1637,
+      "seen_count_total": 1641,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -1152,7 +1138,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -1668,7 +1654,10 @@
         "S1722",
         "S1725",
         "S1727",
-        "S1730"
+        "S1730",
+        "S1736",
+        "S1740",
+        "S1743"
       ],
       "top_signals": [
         {
@@ -1712,7 +1701,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 8.14,
+      "velocity_7run_delta": 9.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1789,6 +1778,73 @@
         }
       ],
       "velocity_7run_delta": 0.0,
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation"
+    },
+    {
+      "trend_key": "fitness tracker",
+      "name": "Fitness Tracker",
+      "name_zh": null,
+      "signal_count": 4,
+      "source_types": [
+        "community",
+        "media"
+      ],
+      "source_names": [
+        "Reddit r/gadgets",
+        "SlashGear",
+        "TechCrunch Hardware"
+      ],
+      "has_behavior_source": true,
+      "avg_signal_strength": 1.32,
+      "max_signal_strength": 2.9,
+      "seen_count_total": 13,
+      "matched_watch_topics": [
+        "big_tech_peripherals"
+      ],
+      "first_seen_at": "2026-05-07T20:19:03.009396Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
+      "evidence_signal_ids": [
+        "S166",
+        "S410",
+        "S1212",
+        "S1735"
+      ],
+      "top_signals": [
+        {
+          "id": "S1212",
+          "source_name": "Reddit r/gadgets",
+          "source_type": "community",
+          "source_title": "Apple is reportedly working on a screenless fitness tracker",
+          "source_url": "https://www.reddit.com/r/gadgets/comments/1wo6y4g/apple_is_reportedly_working_on_a_screenless/",
+          "signal_strength": 2.9
+        },
+        {
+          "id": "S166",
+          "source_name": "TechCrunch Hardware",
+          "source_type": "media",
+          "source_title": "Google unveils Whoop-like screenless Fitbit Air",
+          "source_url": "https://techcrunch.com/2026/05/07/google-unveils-whoop-like-screenless-fitbit-air/",
+          "signal_strength": 0.9
+        },
+        {
+          "id": "S410",
+          "source_name": "SlashGear",
+          "source_type": "media",
+          "source_title": "5 Cheaper Alternatives To The Whoop Fitness Tracker",
+          "source_url": "https://www.slashgear.com/2185465/cheaper-alternatives-whoop-fitness-tracker/",
+          "signal_strength": 0.75
+        },
+        {
+          "id": "S1735",
+          "source_name": "SlashGear",
+          "source_type": "media",
+          "source_title": "Not Whoop: This Was The Top-Selling Screenless Fitness Tracker In Q3 2026, Per Omdia",
+          "source_url": "https://www.slashgear.com/2340568/top-selling-screenless-fitness-tracker-q3-2026-not-whoop/",
+          "signal_strength": 0.75
+        }
+      ],
+      "velocity_7run_delta": 1.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1921,7 +1977,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 0.29,
+      "velocity_7run_delta": 0.14,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1997,7 +2053,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 789,
+      "signal_count": 796,
       "source_types": [
         "community",
         "developer",
@@ -2011,7 +2067,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.14,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1440,
+      "seen_count_total": 1448,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -2027,7 +2083,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -2817,7 +2873,14 @@
         "S1726",
         "S1728",
         "S1731",
-        "S1733"
+        "S1733",
+        "S1734",
+        "S1737",
+        "S1738",
+        "S1741",
+        "S1742",
+        "S1744",
+        "S1746"
       ],
       "top_signals": [
         {
@@ -2861,7 +2924,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 14.57,
+      "velocity_7run_delta": 17.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2869,7 +2932,7 @@
       "trend_key": "watch:geek_ai_productivity_hardware",
       "name": "Geek AI Productivity Hardware",
       "name_zh": null,
-      "signal_count": 177,
+      "signal_count": 178,
       "source_types": [
         "community",
         "crowdfunding",
@@ -2895,9 +2958,9 @@
         "ZSA Moonlander"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.12,
+      "avg_signal_strength": 1.13,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4731,
+      "seen_count_total": 4753,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -2907,7 +2970,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -3085,7 +3148,8 @@
         "S1714",
         "S1720",
         "S1729",
-        "S1732"
+        "S1732",
+        "S1739"
       ],
       "top_signals": [
         {
@@ -3129,7 +3193,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 5.71,
+      "velocity_7run_delta": 5.43,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -3184,12 +3248,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 18,
+      "seen_count_total": 19,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-10T08:07:53.900014Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S1605"
       ],
@@ -3745,41 +3809,6 @@
           "source_type": "product_launch",
           "source_title": "AIFORPET",
           "source_url": "https://www.producthunt.com/products/aiforpet",
-          "signal_strength": 2.55
-        }
-      ],
-      "velocity_7run_delta": 0.0,
-      "trend_status": "Watch",
-      "trend_reason": "single_network_or_low_velocity"
-    },
-    {
-      "trend_key": "ai search console",
-      "name": "AI Search Console",
-      "name_zh": null,
-      "signal_count": 1,
-      "source_types": [
-        "product_launch"
-      ],
-      "source_names": [
-        "Product Hunt"
-      ],
-      "has_behavior_source": true,
-      "avg_signal_strength": 2.55,
-      "max_signal_strength": 2.55,
-      "seen_count_total": 1,
-      "matched_watch_topics": [],
-      "first_seen_at": "2026-07-30T20:17:31.165146Z",
-      "last_seen_at": "2026-07-30T20:17:31.165146Z",
-      "evidence_signal_ids": [
-        "S818"
-      ],
-      "top_signals": [
-        {
-          "id": "S818",
-          "source_name": "Product Hunt",
-          "source_type": "product_launch",
-          "source_title": "AI Search Console",
-          "source_url": "https://www.producthunt.com/products/ai-search-console",
           "signal_strength": 2.55
         }
       ],
@@ -4813,13 +4842,13 @@
       "has_behavior_source": false,
       "avg_signal_strength": 1.3,
       "max_signal_strength": 1.3,
-      "seen_count_total": 1,
+      "seen_count_total": 2,
       "matched_watch_topics": [
         "big_tech_peripherals",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-12-08T06:22:52.976452Z",
-      "last_seen_at": "2026-12-08T06:22:52.976452Z",
+      "last_seen_at": "2026-12-11T09:37:20.140989Z",
       "evidence_signal_ids": [
         "S1719"
       ],
@@ -6257,7 +6286,7 @@
           "signal_strength": 0.75
         }
       ],
-      "velocity_7run_delta": 0.14,
+      "velocity_7run_delta": 0.0,
       "trend_status": "Noise",
       "trend_reason": "media_only_awareness"
     },
