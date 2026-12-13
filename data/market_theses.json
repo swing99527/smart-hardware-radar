@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-12T10:02:11.310435Z",
+  "generated_at": "2026-12-13T07:54:13.581603Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 568,
+      "signal_count": 570,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -334,6 +334,8 @@
         "S1749",
         "S175",
         "S1752",
+        "S1754",
+        "S1756",
         "S177",
         "S179",
         "S180",
@@ -1626,7 +1628,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 813,
+      "signal_count": 816,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2067,6 +2069,9 @@
         "S1748",
         "S1750",
         "S1753",
+        "S1755",
+        "S1757",
+        "S1758",
         "S176",
         "S178",
         "S182",
@@ -3808,6 +3813,60 @@
     },
     {
       "id": "M032",
+      "thesis_key": "emerging_ai_fan",
+      "name": "AI Fan",
+      "name_zh": "AI Fan",
+      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
+      "hardware_form_factors": [
+        "AI Fan"
+      ],
+      "buyer_segments": [
+        "early adopters"
+      ],
+      "evidence_status": "Noise",
+      "evidence_score": 15,
+      "source_mix": {
+        "media": 1
+      },
+      "source_names": [
+        "The Verge"
+      ],
+      "signal_count": 1,
+      "trend_key": "ai fan",
+      "trend_status": "Noise",
+      "trend_reason": "media_only_awareness",
+      "evidence_signal_ids": [
+        "S1759"
+      ],
+      "top_signals": [
+        {
+          "id": "S1759",
+          "source_name": "The Verge",
+          "source_type": "media",
+          "source_title": "AI fan films have none of their low-budget predecessors’ human charm",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+          "signal_strength": 0.75
+        }
+      ],
+      "missing_evidence": [
+        "demand_behavior",
+        "market_validation",
+        "supply_chain",
+        "productization",
+        "source_diversity"
+      ],
+      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
+      "next_validation": [
+        "reddit_pain_scan",
+        "google_trends_keyword_scan",
+        "youtube_review_query",
+        "amazon_keyword_scan",
+        "amazon_competition_snapshot"
+      ],
+      "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
+    },
+    {
+      "id": "M033",
       "thesis_key": "emerging_ai_ring",
       "name": "AI Ring",
       "name_zh": "AI Ring",
