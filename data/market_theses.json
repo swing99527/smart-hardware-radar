@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-17T00:48:51.200989Z",
+  "generated_at": "2026-12-17T22:42:01.908269Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 581,
+      "signal_count": 584,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -349,6 +349,9 @@
         "S1788",
         "S179",
         "S1790",
+        "S1792",
+        "S1794",
+        "S1797",
         "S180",
         "S181",
         "S184",
@@ -1157,7 +1160,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 26,
+      "signal_count": 27,
       "trend_key": "cluster:smart_home_security",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1176,6 +1179,7 @@
         "S133",
         "S1512",
         "S1557",
+        "S1796",
         "S300",
         "S377",
         "S384",
@@ -1191,6 +1195,14 @@
       ],
       "top_signals": [
         {
+          "id": "S1796",
+          "source_name": "Reddit r/smarthome",
+          "source_type": "community",
+          "source_title": "Smart lock recommendations",
+          "source_url": "https://www.reddit.com/r/smarthome/comments/1ykba7b/smart_lock_recommendations/",
+          "signal_strength": 2.9
+        },
+        {
           "id": "S003",
           "source_name": "Reddit r/smarthome",
           "source_type": "community",
@@ -1205,14 +1217,6 @@
           "source_title": "Smart lock? No smart home anything...",
           "source_url": "https://www.reddit.com/r/smarthome/comments/1u0gv31/smart_lock_no_smart_home_anything/",
           "signal_strength": 2.8
-        },
-        {
-          "id": "S995",
-          "source_name": "Reddit r/smarthome",
-          "source_type": "community",
-          "source_title": "What smart lock brand is this?",
-          "source_url": "https://www.reddit.com/r/smarthome/comments/1vvsdzl/what_smart_lock_brand_is_this/",
-          "signal_strength": 2.55
         },
         {
           "id": "S133",
@@ -1643,7 +1647,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 832,
+      "signal_count": 835,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2105,6 +2109,9 @@
         "S1785",
         "S1789",
         "S1791",
+        "S1793",
+        "S1795",
+        "S1798",
         "S182",
         "S183",
         "S187",

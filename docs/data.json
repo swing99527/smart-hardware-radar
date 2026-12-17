@@ -822,11 +822,11 @@
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "metrics": {
-        "github_stars": 5229,
-        "github_forks": 1319,
-        "github_open_issues": 1600,
+        "github_stars": 5232,
+        "github_forks": 1323,
+        "github_open_issues": 1574,
         "github_language": "Python",
-        "github_pushed_at": "2026-12-17T00:44:00Z",
+        "github_pushed_at": "2026-12-17T22:38:18Z",
         "github_topics": [
           "deep-learning",
           "embedded",
@@ -854,8 +854,8 @@
         "signal_strength": 2.8
       },
       "dedupe_key": "59b6ea3c3b05174c",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 243,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 244,
       "extraction": null,
       "gate_status": "watch_only",
       "gate_reason": "watch_only_source",
@@ -1082,19 +1082,19 @@
       "raw_text": "openclaw/openclaw - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "observed_at": "2026-05-01T17:43:15.186352Z",
       "first_seen_at": "2026-05-01T17:43:15.186352Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 234,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 235,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 396322,
-        "github_forks": 83230,
-        "github_open_issues": 10690,
+        "github_stars": 396371,
+        "github_forks": 83242,
+        "github_open_issues": 10500,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-17T00:47:42Z",
+        "github_pushed_at": "2026-12-17T22:41:05Z",
         "github_topics": [
           "ai",
           "assistant",
@@ -1272,19 +1272,19 @@
       "raw_text": "google-gemini/gemini-cli - An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "observed_at": "2026-05-01T17:43:15.186352Z",
       "first_seen_at": "2026-05-01T17:43:15.186352Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 234,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 235,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 110028,
-        "github_forks": 15171,
-        "github_open_issues": 851,
+        "github_stars": 110042,
+        "github_forks": 15174,
+        "github_open_issues": 871,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-16T22:40:42Z",
+        "github_pushed_at": "2026-12-17T21:53:49Z",
         "github_topics": [
           "ai",
           "ai-agents",
@@ -1332,19 +1332,19 @@
       "raw_text": "NousResearch/hermes-agent - The agent that grows with you",
       "observed_at": "2026-05-01T17:43:15.186352Z",
       "first_seen_at": "2026-05-01T17:43:15.186352Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 234,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 235,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 273550,
-        "github_forks": 62431,
-        "github_open_issues": 56821,
+        "github_stars": 273922,
+        "github_forks": 62540,
+        "github_open_issues": 57299,
         "github_language": "Python",
-        "github_pushed_at": "2026-12-17T00:46:12Z",
+        "github_pushed_at": "2026-12-17T22:42:06Z",
         "github_topics": [
           "ai",
           "ai-agent",
@@ -1521,19 +1521,19 @@
       "raw_text": "asgeirtj/system_prompts_leaks - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
       "observed_at": "2026-05-01T17:43:15.186352Z",
       "first_seen_at": "2026-05-01T17:43:15.186352Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 66,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 67,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 74781,
-        "github_forks": 12204,
+        "github_stars": 74826,
+        "github_forks": 12203,
         "github_open_issues": 22,
         "github_language": "JavaScript",
-        "github_pushed_at": "2026-12-15T18:24:53Z",
+        "github_pushed_at": "2026-12-17T17:11:45Z",
         "github_topics": [
           "ai",
           "ai-agents",
@@ -1950,17 +1950,17 @@
       "raw_text": "mukul975/Anthropic-Cybersecurity-Skills - 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
       "observed_at": "2026-05-01T17:43:15.186352Z",
       "first_seen_at": "2026-05-01T17:43:15.186352Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 117,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 118,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 37646,
-        "github_forks": 4623,
-        "github_open_issues": 86,
+        "github_stars": 37671,
+        "github_forks": 4627,
+        "github_open_issues": 88,
         "github_language": "Python",
         "github_pushed_at": "2026-12-10T04:50:04Z",
         "github_topics": [
@@ -3127,8 +3127,8 @@
       "raw_text": "Best hardware options for deploying OpenClaw - TechRadar",
       "observed_at": "2026-05-01T21:13:19.090086Z",
       "first_seen_at": "2026-05-01T21:13:19.090086Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 219,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 220,
       "candidate_category": "OpenClaw Hardware Bridge",
       "candidate_key": "openclaw hardware bridge",
       "category_eligible": false,
@@ -4032,19 +4032,19 @@
       "raw_text": "mkiol/dsnote - Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.",
       "observed_at": "2026-05-01T20:08:31.823442Z",
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 228,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 229,
       "candidate_category": "AI Recorder Device",
       "candidate_key": "ai recorder device",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 1738,
+        "github_stars": 1739,
         "github_forks": 78,
-        "github_open_issues": 153,
+        "github_open_issues": 152,
         "github_language": "C++",
-        "github_pushed_at": "2026-12-12T13:50:42Z",
+        "github_pushed_at": "2026-12-17T19:49:23Z",
         "github_topics": [
           "asr",
           "flatpak-applications",
@@ -4294,19 +4294,19 @@
       "raw_text": "alibaba/MNN - MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
       "observed_at": "2026-05-01T20:08:31.823442Z",
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 228,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 229,
       "candidate_category": "AI Camera Node",
       "candidate_key": "ai camera node",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 16797,
-        "github_forks": 2574,
-        "github_open_issues": 169,
+        "github_stars": 16803,
+        "github_forks": 2575,
+        "github_open_issues": 172,
         "github_language": "C++",
-        "github_pushed_at": "2026-12-16T07:29:50Z",
+        "github_pushed_at": "2026-12-17T08:47:31Z",
         "github_topics": [
           "arm",
           "convolution",
@@ -4936,8 +4936,8 @@
       "raw_text": "kaixxx/noScribe - Cutting edge AI technology for automated audio transcription. A nice GUI for OpenAIs Whisper and pyannote (speaker identification)",
       "observed_at": "2026-05-01T20:08:31.823442Z",
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 227,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 228,
       "candidate_category": "AI Camera Node",
       "candidate_key": "ai camera node",
       "category_eligible": false,
@@ -6369,8 +6369,8 @@
       "raw_text": "Elgato Stream Deck programmable workflow controller with plugin marketplace",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6412,8 +6412,8 @@
       "raw_text": "ZSA Moonlander high-end split ergonomic programmable keyboard",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6459,8 +6459,8 @@
       "raw_text": "Keychron global DTC mechanical keyboard brand with QMK and VIA programmable keyboards",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6504,8 +6504,8 @@
       "raw_text": "Wooting high-end analog magnetic switch gaming keyboard",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6547,8 +6547,8 @@
       "raw_text": "Loupedeck creative control console for creator workflows",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6590,8 +6590,8 @@
       "raw_text": "Work Louder creator keyboard and workflow controller hardware",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6633,8 +6633,8 @@
       "raw_text": "CharaChorder high-speed text input keyboard device",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6678,8 +6678,8 @@
       "raw_text": "Naya modular ergonomic keyboard and productivity controller",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -6723,8 +6723,8 @@
       "raw_text": "Glove80 wireless split ergonomic keyboard",
       "observed_at": "2026-05-04T20:52:45.244104Z",
       "first_seen_at": "2026-05-04T20:52:45.244104Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 226,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 227,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -7352,19 +7352,19 @@
       "raw_text": "qmk/qmk_firmware - Open-source keyboard firmware for Atmel AVR and Arm USB families",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 225,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 226,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 20866,
-        "github_forks": 44420,
-        "github_open_issues": 597,
+        "github_stars": 20870,
+        "github_forks": 44421,
+        "github_open_issues": 595,
         "github_language": "C",
-        "github_pushed_at": "2026-12-16T11:08:09Z",
+        "github_pushed_at": "2026-12-17T06:10:07Z",
         "github_topics": [
           "atmel-avr",
           "c",
@@ -7412,8 +7412,8 @@
       "raw_text": "bitfocus/companion - Bitfocus Companion enables the Elgato Stream Deck and other controllers to be a professional shotbox surface for an increasing amount of different presentation switchers, video playback software and broadcast equipment.",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 225,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 226,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -7421,10 +7421,10 @@
       "extraction": null,
       "metrics": {
         "github_stars": 2396,
-        "github_forks": 605,
-        "github_open_issues": 300,
+        "github_forks": 606,
+        "github_open_issues": 299,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-16T22:50:29Z",
+        "github_pushed_at": "2026-12-17T22:41:16Z",
         "github_topics": [
           "artnet",
           "atem",
@@ -7582,16 +7582,16 @@
       "raw_text": "zmkfirmware/zmk - ZMK Firmware Repository",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 225,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 226,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 4369,
-        "github_forks": 4329,
+        "github_stars": 4371,
+        "github_forks": 4330,
         "github_open_issues": 454,
         "github_language": "C",
         "github_pushed_at": "2026-12-16T01:08:51Z",
@@ -7641,19 +7641,19 @@
       "raw_text": "nekename/OpenDeck - Linux software for the Stream Deck with support for original Elgato Stream Deck plugins",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 225,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 226,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 2561,
-        "github_forks": 251,
-        "github_open_issues": 60,
+        "github_stars": 2566,
+        "github_forks": 253,
+        "github_open_issues": 63,
         "github_language": "Rust",
-        "github_pushed_at": "2026-12-13T14:46:25Z",
+        "github_pushed_at": "2026-12-17T05:54:15Z",
         "github_topics": [
           "cross-platform",
           "elgato",
@@ -7746,19 +7746,19 @@
       "raw_text": "qmk/qmk_toolbox - A Toolbox companion for QMK Firmware",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-10-03T22:03:15.581084Z",
-      "seen_count": 147,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 148,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 3096,
-        "github_forks": 563,
-        "github_open_issues": 25,
+        "github_stars": 3134,
+        "github_forks": 566,
+        "github_open_issues": 16,
         "github_language": "C#",
-        "github_pushed_at": "2026-08-20T10:47:05Z",
+        "github_pushed_at": "2026-12-17T01:23:20Z",
         "github_topics": [
           "atmel",
           "avr",
@@ -7805,8 +7805,8 @@
       "raw_text": "abcminiuser/python-elgato-streamdeck - Python library to control the Elgato Stream Deck.",
       "observed_at": "2026-05-04T20:20:47.994844Z",
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 140,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 141,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -8040,19 +8040,19 @@
       "raw_text": "Genesis-Embodied-AI/genesis-world - Simulation platform for general-purpose robotics & embodied AI learning.",
       "observed_at": "2026-05-05T20:11:49.626792Z",
       "first_seen_at": "2026-05-05T20:11:49.626792Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 224,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 225,
       "candidate_category": "Robot Agent Kit",
       "candidate_key": "robot agent kit",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 30447,
-        "github_forks": 2963,
-        "github_open_issues": 174,
+        "github_stars": 30455,
+        "github_forks": 2964,
+        "github_open_issues": 178,
         "github_language": "Python",
-        "github_pushed_at": "2026-12-16T16:39:27Z",
+        "github_pushed_at": "2026-12-17T17:30:48Z",
         "github_topics": []
       },
       "tags": [
@@ -14776,19 +14776,19 @@
       "raw_text": "affaan-m/ECC - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "observed_at": "2026-05-19T20:47:17.120717Z",
       "first_seen_at": "2026-05-19T20:47:17.120717Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 210,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 211,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 323953,
-        "github_forks": 47382,
-        "github_open_issues": 287,
+        "github_stars": 324355,
+        "github_forks": 47421,
+        "github_open_issues": 222,
         "github_language": "JavaScript",
-        "github_pushed_at": "2026-12-16T02:51:03Z",
+        "github_pushed_at": "2026-12-17T16:35:03Z",
         "github_topics": [
           "ai-agents",
           "anthropic",
@@ -16203,17 +16203,17 @@
       "raw_text": "wshobson/agents - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "observed_at": "2026-05-22T20:43:57.980755Z",
       "first_seen_at": "2026-05-22T20:43:57.980755Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 129,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 130,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 43845,
-        "github_forks": 4641,
-        "github_open_issues": 11,
+        "github_stars": 43888,
+        "github_forks": 4639,
+        "github_open_issues": 13,
         "github_language": "Python",
         "github_pushed_at": "2026-12-14T17:34:46Z",
         "github_topics": [
@@ -19182,15 +19182,15 @@
       "raw_text": "alphacep/vosk-api - Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node",
       "observed_at": "2026-05-29T21:10:19.669107Z",
       "first_seen_at": "2026-05-29T21:10:19.669107Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 177,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 178,
       "candidate_category": "AI Recorder Device",
       "candidate_key": "ai recorder device",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 15326,
+        "github_stars": 15328,
         "github_forks": 1773,
         "github_open_issues": 605,
         "github_language": "Jupyter Notebook",
@@ -24537,8 +24537,8 @@
       "raw_text": "OpenMind/OM1 - Modular AI HAL (Hardware Abstraction Layer) for Robots",
       "observed_at": "2026-06-12T21:03:31.712753Z",
       "first_seen_at": "2026-06-12T21:03:31.712753Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 186,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 187,
       "candidate_category": "AI Robotics Hardware",
       "candidate_key": "ai robotics hardware",
       "category_eligible": false,
@@ -33827,19 +33827,19 @@
       "raw_text": "sickn33/agentic-awesome-skills - 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "observed_at": "2026-07-08T20:23:52.447944Z",
       "first_seen_at": "2026-07-08T20:23:52.447944Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 58,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 59,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 51617,
-        "github_forks": 7524,
-        "github_open_issues": 14,
+        "github_stars": 51666,
+        "github_forks": 7535,
+        "github_open_issues": 6,
         "github_language": "Python",
-        "github_pushed_at": "2026-12-16T23:49:25Z",
+        "github_pushed_at": "2026-12-17T15:23:32Z",
         "github_topics": [
           "agent-skills",
           "agentic-skills",
@@ -42149,16 +42149,16 @@
       "raw_text": "TianxingChen/Embodied-AI-Guide - [Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide",
       "observed_at": "2026-08-02T20:12:36.313717Z",
       "first_seen_at": "2026-08-02T20:12:36.313717Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 135,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 136,
       "candidate_category": "Robot Agent Kit",
       "candidate_key": "robot agent kit",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 17243,
-        "github_forks": 1110,
+        "github_stars": 17250,
+        "github_forks": 1111,
         "github_open_issues": 7,
         "github_language": null,
         "github_pushed_at": "2026-11-17T19:28:33Z",
@@ -45395,19 +45395,19 @@
       "raw_text": "Graphify-Labs/graphify - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "observed_at": "2026-08-12T20:01:44.211739Z",
       "first_seen_at": "2026-08-12T20:01:44.211739Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 125,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 126,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 161784,
-        "github_forks": 15623,
-        "github_open_issues": 2028,
+        "github_stars": 162139,
+        "github_forks": 15656,
+        "github_open_issues": 2040,
         "github_language": "Python",
-        "github_pushed_at": "2026-12-16T20:09:00Z",
+        "github_pushed_at": "2026-12-17T20:36:33Z",
         "github_topics": [
           "ai-agents",
           "antigravity",
@@ -46164,8 +46164,8 @@
       "raw_text": "reolink/reolink-cli - Official command-line tool for Reolink IP cameras, doorbells and NVRs — LAN only, no cloud. Snapshots, PTZ, RTSP/RTMP stream URLs, two-way audio (talkback/TTS), motion and AI detection, event monitoring, VOD download. JSON output and a built-in MCP server. Works with Home Assistant, Frigate and go2rtc.",
       "observed_at": "2026-08-14T19:49:52.525781Z",
       "first_seen_at": "2026-08-14T19:49:52.525781Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 123,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 124,
       "candidate_category": "OpenClaw Hardware Bridge",
       "candidate_key": "openclaw hardware bridge",
       "category_eligible": false,
@@ -55679,8 +55679,8 @@
       "raw_text": "Introducing Oracle Integration MCP Gateway: Governed Access for Enterprise AI Agents - Oracle Blogs",
       "observed_at": "2026-09-11T21:36:32.497580Z",
       "first_seen_at": "2026-09-11T21:36:32.497580Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
-      "seen_count": 66,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 67,
       "candidate_category": "Agentic Edge Hardware",
       "candidate_key": "agentic edge hardware",
       "category_eligible": false,
@@ -56530,15 +56530,15 @@
       "raw_text": "vinta/pangu.js - Opinionated paranoid text spacing in JavaScript, with on-device AI semantic judgment",
       "observed_at": "2026-09-13T21:19:01.643295Z",
       "first_seen_at": "2026-09-13T21:19:01.643295Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 93,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 94,
       "candidate_category": "On Device AI Project",
       "candidate_key": "on device ai project",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 4880,
+        "github_stars": 4879,
         "github_forks": 323,
         "github_open_issues": 9,
         "github_language": "TypeScript",
@@ -60912,8 +60912,8 @@
       "raw_text": "ErgoDox EZ: An incredible mechanical keyboard by Erez Zukerman - Indiegogo",
       "observed_at": "2026-09-28T23:46:34.212611Z",
       "first_seen_at": "2026-09-28T23:46:34.212611Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 73,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 74,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -65912,19 +65912,19 @@
       "raw_text": "morluto/rea - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "observed_at": "2026-10-13T23:13:13.995466Z",
       "first_seen_at": "2026-10-13T23:13:13.995466Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 64,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 65,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 501810,
-        "github_forks": 120241,
-        "github_open_issues": 1198,
+        "github_stars": 502876,
+        "github_forks": 120398,
+        "github_open_issues": 1026,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-17T00:49:04Z",
+        "github_pushed_at": "2026-12-17T17:20:44Z",
         "github_topics": [
           "agent-skills",
           "ai",
@@ -67431,16 +67431,16 @@
       "raw_text": "Evil0ctal/Douyin_TikTok_Download_API - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
       "observed_at": "2026-10-18T21:20:25.383828Z",
       "first_seen_at": "2026-10-18T21:20:25.383828Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 59,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 60,
       "candidate_category": "AI Recorder Device",
       "candidate_key": "ai recorder device",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 21948,
-        "github_forks": 3046,
+        "github_stars": 21961,
+        "github_forks": 3043,
         "github_open_issues": 5,
         "github_language": "Python",
         "github_pushed_at": "2026-12-06T07:26:04Z",
@@ -71815,19 +71815,19 @@
       "raw_text": "stablyai/orca - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "observed_at": "2026-10-30T22:52:21.856529Z",
       "first_seen_at": "2026-10-30T22:52:21.856529Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 47,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 48,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 188861,
-        "github_forks": 12183,
-        "github_open_issues": 13957,
+        "github_stars": 191752,
+        "github_forks": 12376,
+        "github_open_issues": 14140,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-17T00:47:49Z",
+        "github_pushed_at": "2026-12-17T22:40:22Z",
         "github_topics": [
           "agent-ide",
           "ai-agents",
@@ -71886,16 +71886,16 @@
       "raw_text": "Octoday-Hub/Embodied-AI - 「Octoday Hub 星期八具身智能生态社区」聚合论文、项目、课程、工具、数据集、招聘等资源，连接全球开发者、研究者与产业伙伴。",
       "observed_at": "2026-10-30T22:52:21.856529Z",
       "first_seen_at": "2026-10-30T22:52:21.856529Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 47,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 48,
       "candidate_category": "Robot Agent Kit",
       "candidate_key": "robot agent kit",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 3322,
-        "github_forks": 305,
+        "github_stars": 3333,
+        "github_forks": 306,
         "github_open_issues": 2,
         "github_language": null,
         "github_pushed_at": "2026-12-07T07:12:22Z",
@@ -72482,19 +72482,19 @@
       "raw_text": "wangzan101/Mika - An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "observed_at": "2026-11-01T22:38:51.695654Z",
       "first_seen_at": "2026-11-01T22:38:51.695654Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 45,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 46,
       "candidate_category": "On Device AI Project",
       "candidate_key": "on device ai project",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 11538,
-        "github_forks": 2588,
-        "github_open_issues": 24,
+        "github_stars": 11629,
+        "github_forks": 2601,
+        "github_open_issues": 31,
         "github_language": "Kotlin",
-        "github_pushed_at": "2026-12-16T21:26:12Z",
+        "github_pushed_at": "2026-12-17T17:59:50Z",
         "github_topics": [
           "accessibility",
           "ai-agent",
@@ -72541,8 +72541,8 @@
       "raw_text": "A Friend: Tyrolean Start-up Builds an A.I. Plush Robot on OpenClaw, Shipping Not Before 2027 - www.trendingtopics.eu",
       "observed_at": "2026-11-03T01:28:57.001925Z",
       "first_seen_at": "2026-11-03T01:28:57.001925Z",
-      "last_seen_at": "2026-12-15T14:35:34.419348Z",
-      "seen_count": 37,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 38,
       "candidate_category": "OpenClaw Hardware Bridge",
       "candidate_key": "openclaw hardware bridge",
       "category_eligible": false,
@@ -77374,19 +77374,19 @@
       "raw_text": "cosmo-wander-ai/cosmo-edge - Production-grade C++ edge AI engine for video analytics and on-device VLM across Sophon, Rockchip RKNN, and x86, with visual orchestration, real-time OSD, events, and reproducible benchmarks.",
       "observed_at": "2026-11-18T01:31:40.965528Z",
       "first_seen_at": "2026-11-18T01:31:40.965528Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 25,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 26,
       "candidate_category": "AI Camera Node",
       "candidate_key": "ai camera node",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 2322,
-        "github_forks": 370,
-        "github_open_issues": 14,
+        "github_stars": 2326,
+        "github_forks": 372,
+        "github_open_issues": 13,
         "github_language": "C",
-        "github_pushed_at": "2026-12-15T07:53:00Z",
+        "github_pushed_at": "2026-12-17T09:04:49Z",
         "github_topics": [
           "bm1688",
           "computer-vision",
@@ -77484,8 +77484,8 @@
       "raw_text": "Keychron Orca echo: Split Keyboard with Built-In Trackball - Kickstarter",
       "observed_at": "2026-11-19T01:01:03.580295Z",
       "first_seen_at": "2026-11-19T01:01:03.580295Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 28,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 29,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -78506,15 +78506,15 @@
       "raw_text": "Flan, a wireless split keyboard with 36, 42, 46 or 54 keys (inspired by the Piantor and Cantor)",
       "observed_at": "2026-11-21T23:43:45.707945Z",
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 25,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 26,
       "candidate_category": "Wireless Split Keyboard",
       "candidate_key": "wireless split keyboard",
       "category_eligible": true,
       "extraction_engine": "NLP",
       "extraction": null,
       "metrics": {
-        "reddit_score": 596,
+        "reddit_score": 599,
         "reddit_comments": 59,
         "reddit_upvote_ratio": 0.98,
         "subreddit": "ErgoMechKeyboards",
@@ -80239,8 +80239,8 @@
       "raw_text": "Corsair's Stream Deck keyboard is $90 off — free light for 1,000 buyers - Tom's Hardware",
       "observed_at": "2026-11-28T01:49:42.786240Z",
       "first_seen_at": "2026-11-28T01:49:42.786240Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 15,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 16,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -80579,8 +80579,8 @@
       "raw_text": "Build an OpenClaw-Compatible Robot Arm Using Bambu CyberBrick Parts - Hackster.io",
       "observed_at": "2026-11-29T00:18:32.650400Z",
       "first_seen_at": "2026-11-29T00:18:32.650400Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 6,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 7,
       "candidate_category": "OpenClaw Hardware Bridge",
       "candidate_key": "openclaw hardware bridge",
       "category_eligible": false,
@@ -84543,8 +84543,8 @@
       "raw_text": "Keychron Orca echo: Split Keyboard with Built-In Trackball - Kickstarter",
       "observed_at": "2026-12-10T08:07:53.900014Z",
       "first_seen_at": "2026-12-10T08:07:53.900014Z",
-      "last_seen_at": "2026-12-15T14:35:34.419348Z",
-      "seen_count": 3,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 4,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -85418,8 +85418,8 @@
       "raw_text": "Keychron Orca echo: Split Keyboard with Built-In Trackball - Kickstarter",
       "observed_at": "2026-12-12T10:02:11.310435Z",
       "first_seen_at": "2026-12-12T10:02:11.310435Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 6,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 7,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -86148,8 +86148,8 @@
       "raw_text": "A $5 ESP32 is a better first Home Assistant sensor than anything you can buy off the shelf - XDA",
       "observed_at": "2026-12-15T14:35:34.419348Z",
       "first_seen_at": "2026-12-15T14:35:34.419348Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 3,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 4,
       "candidate_category": "Agentic Edge Hardware",
       "candidate_key": "agentic edge hardware",
       "category_eligible": false,
@@ -86442,19 +86442,19 @@
       "raw_text": "KnowifyLab/Understand-Anything - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "observed_at": "2026-12-15T14:35:34.419348Z",
       "first_seen_at": "2026-12-15T14:35:34.419348Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 3,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 4,
       "candidate_category": "AI Coding Agent Ecosystem",
       "candidate_key": "ai coding agent ecosystem",
       "category_eligible": false,
       "extraction_engine": "QUERY",
       "extraction": null,
       "metrics": {
-        "github_stars": 96685,
-        "github_forks": 8214,
-        "github_open_issues": 380,
+        "github_stars": 96829,
+        "github_forks": 8222,
+        "github_open_issues": 368,
         "github_language": "TypeScript",
-        "github_pushed_at": "2026-12-16T16:19:16Z",
+        "github_pushed_at": "2026-12-17T20:33:21Z",
         "github_topics": [
           "antigravity-skills",
           "business-knowledge",
@@ -86952,8 +86952,8 @@
       "raw_text": "How to turn an old keyboard, numpad, or game controller into a dedicated Home Assistant remote - How-To Geek",
       "observed_at": "2026-12-17T00:48:51.200989Z",
       "first_seen_at": "2026-12-17T00:48:51.200989Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 1,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 2,
       "candidate_category": "Agentic Edge Hardware",
       "candidate_key": "agentic edge hardware",
       "category_eligible": false,
@@ -86994,8 +86994,8 @@
       "raw_text": "Keyboard Maker Keychron Warns That It Briefly Served Malware to Users - PCMag",
       "observed_at": "2026-12-17T00:48:51.200989Z",
       "first_seen_at": "2026-12-17T00:48:51.200989Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 1,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 2,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -87178,8 +87178,8 @@
       "raw_text": "Keychron’s ultra-slim Apple Magic keyboard alternative is down to just $32 for Black Friday - 9to5Toys",
       "observed_at": "2026-12-17T00:48:51.200989Z",
       "first_seen_at": "2026-12-17T00:48:51.200989Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
-      "seen_count": 1,
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 2,
       "candidate_category": "Geek AI Productivity Hardware",
       "candidate_key": "geek ai productivity hardware",
       "category_eligible": false,
@@ -87188,8 +87188,8 @@
       "metrics": {},
       "tags": [
         "hardware_keyword_match",
-        "watch:geek_ai_productivity_hardware",
-        "watch:big_tech_peripherals"
+        "watch:big_tech_peripherals",
+        "watch:geek_ai_productivity_hardware"
       ],
       "matched_watch_topics": [
         "geek_ai_productivity_hardware",
@@ -87407,6 +87407,354 @@
       "cluster_key": null,
       "cluster_name": null,
       "trend_key": "watch:agentic_edge_hardware"
+    },
+    {
+      "id": "S1792",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit OpenClaw Hardware Search",
+      "source_url": "https://www.reddit.com/r/u_RajSri_9/comments/1yn9ju8/built_a_multitenant_ai_meeting_copilot_with/",
+      "source_title": "Built a multi-tenant AI Meeting Co-Pilot with FastAPI, Supabase RLS, React 19, and Groq Whisper (Open Source)",
+      "raw_text": "Built a multi-tenant AI Meeting Co-Pilot with FastAPI, Supabase RLS, React 19, and Groq Whisper (Open Source)",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "OpenClaw Hardware Bridge",
+      "candidate_key": "openclaw hardware bridge",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 1,
+        "reddit_comments": 0,
+        "reddit_upvote_ratio": 1.0,
+        "subreddit": "u_RajSri_9",
+        "created_utc": 1797531440.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:openclaw_hardware_bridge",
+        "watch:ai_model_peripherals",
+        "watch:ai_coding_agent_ecosystem"
+      ],
+      "matched_watch_topics": [
+        "openclaw_hardware_bridge",
+        "ai_model_peripherals",
+        "ai_coding_agent_ecosystem"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 3,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.3
+      },
+      "dedupe_key": "7afc008bb805aaad",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:openclaw_hardware_bridge"
+    },
+    {
+      "id": "S1793",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit Agentic Edge Hardware Search",
+      "source_url": "https://www.reddit.com/r/ArtificialSentience/comments/1yneb4b/ai_continuity_is_on_the_app_store/",
+      "source_title": "AI Continuity is on the App Store",
+      "raw_text": "AI Continuity is on the App Store",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "Agentic Edge Hardware",
+      "candidate_key": "agentic edge hardware",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 2,
+        "reddit_comments": 2,
+        "reddit_upvote_ratio": 0.75,
+        "subreddit": "ArtificialSentience",
+        "created_utc": 1797543281.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:agentic_edge_hardware",
+        "watch:github_ai_projects"
+      ],
+      "matched_watch_topics": [
+        "agentic_edge_hardware",
+        "github_ai_projects"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 2,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.15
+      },
+      "dedupe_key": "3a81965c05d9bc18",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:agentic_edge_hardware"
+    },
+    {
+      "id": "S1794",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit OpenClaw Hardware Search",
+      "source_url": "https://www.reddit.com/r/LowEndLocalAI/comments/1yn7zaz/building_a_247_local_ai_assistant_on_an_rx_6600/",
+      "source_title": "Building a 24/7 local AI assistant on an RX 6600 — model and agent recommendations?",
+      "raw_text": "Building a 24/7 local AI assistant on an RX 6600 — model and agent recommendations?",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "OpenClaw Hardware Bridge",
+      "candidate_key": "openclaw hardware bridge",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 6,
+        "reddit_comments": 4,
+        "reddit_upvote_ratio": 1.0,
+        "subreddit": "LowEndLocalAI",
+        "created_utc": 1797527677.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:openclaw_hardware_bridge",
+        "watch:github_ai_projects",
+        "watch:ai_coding_agent_ecosystem"
+      ],
+      "matched_watch_topics": [
+        "openclaw_hardware_bridge",
+        "github_ai_projects",
+        "ai_coding_agent_ecosystem"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 3,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.3
+      },
+      "dedupe_key": "ba9dc071dd5c73f0",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:openclaw_hardware_bridge"
+    },
+    {
+      "id": "S1795",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit Agentic Edge Hardware Search",
+      "source_url": "https://www.reddit.com/r/Cakewalk/comments/1ynea24/way_to_disable_ai_feature_altogether/",
+      "source_title": "Way to disable AI feature altogether?",
+      "raw_text": "Way to disable AI feature altogether?",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "Agentic Edge Hardware",
+      "candidate_key": "agentic edge hardware",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 3,
+        "reddit_comments": 0,
+        "reddit_upvote_ratio": 1.0,
+        "subreddit": "Cakewalk",
+        "created_utc": 1797543205.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:agentic_edge_hardware",
+        "watch:github_ai_projects"
+      ],
+      "matched_watch_topics": [
+        "agentic_edge_hardware",
+        "github_ai_projects"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 2,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.15
+      },
+      "dedupe_key": "9dc3401cebf270b3",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:agentic_edge_hardware"
+    },
+    {
+      "id": "S1796",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit r/smarthome",
+      "source_url": "https://www.reddit.com/r/smarthome/comments/1ykba7b/smart_lock_recommendations/",
+      "source_title": "Smart lock recommendations",
+      "raw_text": "Smart lock recommendations",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "Smart Lock",
+      "candidate_key": "smart lock",
+      "category_eligible": true,
+      "extraction_engine": "NLP",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 19,
+        "reddit_comments": 55,
+        "reddit_upvote_ratio": 0.82,
+        "subreddit": "smarthome",
+        "created_utc": 1797213594.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:hardware_intersections"
+      ],
+      "matched_watch_topics": [
+        "hardware_intersections"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 5,
+        "specificity": 2,
+        "watch_relevance": 1,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 2.9
+      },
+      "dedupe_key": "b846b4a7c540c194",
+      "gate_status": "promoted",
+      "gate_reason": "existing_category",
+      "cluster_key": "cluster:smart_home_security",
+      "cluster_name": "Smart Home Security Device",
+      "cluster_name_zh": "智能家居安防设备",
+      "trend_key": "cluster:smart_home_security"
+    },
+    {
+      "id": "S1797",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit OpenClaw Hardware Search",
+      "source_url": "https://www.reddit.com/r/u_Few_Ingenuity_4374/comments/1yn6zbd/we_built_an_opensource_ai_meeting_copilot_that/",
+      "source_title": "We built an open-source AI Meeting Co-Pilot that works Before, During, and After the call (FastAPI + React 19 + Groq)",
+      "raw_text": "We built an open-source AI Meeting Co-Pilot that works Before, During, and After the call (FastAPI + React 19 + Groq)",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "OpenClaw Hardware Bridge",
+      "candidate_key": "openclaw hardware bridge",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 1,
+        "reddit_comments": 0,
+        "reddit_upvote_ratio": 1.0,
+        "subreddit": "u_Few_Ingenuity_4374",
+        "created_utc": 1797525254.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:openclaw_hardware_bridge",
+        "watch:ai_coding_agent_ecosystem"
+      ],
+      "matched_watch_topics": [
+        "openclaw_hardware_bridge",
+        "ai_coding_agent_ecosystem"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 2,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.15
+      },
+      "dedupe_key": "d1c1483ad749def3",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:openclaw_hardware_bridge"
+    },
+    {
+      "id": "S1798",
+      "source_type": "community",
+      "source_language": "en",
+      "source_name": "Reddit Agentic Edge Hardware Search",
+      "source_url": "https://www.reddit.com/r/homeautomation/comments/1yndwbn/need_a_recommendation_for_window_camera_that/",
+      "source_title": "Need a recommendation for window camera that works with Home Assistant",
+      "raw_text": "Need a recommendation for window camera that works with Home Assistant",
+      "observed_at": "2026-12-17T22:42:01.908269Z",
+      "first_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "seen_count": 1,
+      "candidate_category": "Agentic Edge Hardware",
+      "candidate_key": "agentic edge hardware",
+      "category_eligible": false,
+      "extraction_engine": "QUERY",
+      "extraction": null,
+      "metrics": {
+        "reddit_score": 0,
+        "reddit_comments": 1,
+        "reddit_upvote_ratio": 0.5,
+        "subreddit": "homeautomation",
+        "created_utc": 1797542204.0
+      },
+      "tags": [
+        "hardware_keyword_match",
+        "reddit_engagement",
+        "watch:agentic_edge_hardware",
+        "watch:github_ai_projects",
+        "watch:hardware_intersections"
+      ],
+      "matched_watch_topics": [
+        "agentic_edge_hardware",
+        "github_ai_projects",
+        "hardware_intersections"
+      ],
+      "l0_scores": {
+        "source_quality": 2,
+        "behavior_strength": 1,
+        "specificity": 0,
+        "watch_relevance": 3,
+        "diffusion_stage": "early_adopter",
+        "signal_strength": 1.3
+      },
+      "dedupe_key": "b3acae1ff3832f66",
+      "gate_status": "watch_only",
+      "gate_reason": "watch_only_source",
+      "cluster_key": null,
+      "cluster_name": null,
+      "trend_key": "watch:agentic_edge_hardware"
     }
   ],
   "source_health": [
@@ -87421,7 +87769,7 @@
       "error": "XML parse failed: not well-formed (invalid token): line 10, column 168",
       "rate_limit": {},
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
       "last_success_at": "2026-08-04T20:36:44.986618Z",
       "auth_mode": "none"
     },
@@ -87435,9 +87783,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 81,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 80,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "auth_mode": "none"
     },
     {
@@ -87452,8 +87800,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Elgato Stream Deck",
@@ -87467,8 +87815,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Engadget",
@@ -87479,9 +87827,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 6,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -87496,9 +87844,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 64,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 65,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub AI Camera Node",
@@ -87513,11 +87861,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "16",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub AI Recorder Device",
@@ -87532,11 +87880,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "15",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub AI Workflow Controller",
@@ -87551,11 +87899,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "11",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Agentic Edge Hardware",
@@ -87570,10 +87918,10 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "18",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
       "last_success_at": null
     },
     {
@@ -87589,11 +87937,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "23",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Codex Ecosystem",
@@ -87608,11 +87956,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "22",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Edge AI Camera",
@@ -87627,11 +87975,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "29",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Gemini Code Ecosystem",
@@ -87646,11 +87994,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "21",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Local AI Box",
@@ -87665,10 +88013,10 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "17",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
       "last_success_at": null
     },
     {
@@ -87684,11 +88032,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "25",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 8,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub OpenClaw Camera Node",
@@ -87703,11 +88051,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "19",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub OpenClaw Ecosystem",
@@ -87722,11 +88070,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "24",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub OpenClaw Hardware Bridge",
@@ -87741,11 +88089,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "20",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Programmable Keyboard Firmware",
@@ -87760,11 +88108,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "13",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
-      "item_count": 5,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 6,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Robot Agent Kit",
@@ -87779,11 +88127,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "14",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Robotics AI Hardware",
@@ -87798,11 +88146,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "28",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Stream Deck Plugin Ecosystem",
@@ -87817,11 +88165,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "12",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Voice AI Device",
@@ -87836,11 +88184,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "26",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "GitHub Wearable AI",
@@ -87855,11 +88203,11 @@
       "rate_limit": {
         "x-ratelimit-limit": "30",
         "x-ratelimit-remaining": "27",
-        "x-ratelimit-reset": "1797468608"
+        "x-ratelimit-reset": "1797547399"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Gizmodo",
@@ -87871,9 +88219,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 66,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 70,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "auth_mode": "none"
     },
     {
@@ -87888,8 +88236,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Google Trends US Daily",
@@ -87901,8 +88249,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 5,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -87915,9 +88263,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 4,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 8,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -87933,8 +88281,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Indiegogo Tech",
@@ -87946,9 +88294,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 62,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 61,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "auth_mode": "none"
     },
     {
@@ -87963,8 +88311,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Kickstarter Design",
@@ -87975,9 +88323,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 7,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 3,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -87992,9 +88340,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 19,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 16,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Kickstarter Tech",
@@ -88005,9 +88353,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 7,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 3,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88023,8 +88371,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Naya",
@@ -88038,8 +88386,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "OpenClaw Hardware News",
@@ -88051,9 +88399,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 56,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 55,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "auth_mode": "none"
     },
     {
@@ -88065,9 +88413,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 3,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 5,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88083,11 +88431,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "989.0",
-        "x-ratelimit-reset": "53"
+        "x-ratelimit-reset": "463"
       },
-      "item_count": 32,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 21,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit Geek Productivity Hardware Search",
@@ -88101,11 +88449,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "988.0",
-        "x-ratelimit-reset": "52"
+        "x-ratelimit-reset": "461"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit OpenClaw Hardware Search",
@@ -88119,11 +88467,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "990.0",
-        "x-ratelimit-reset": "54"
+        "x-ratelimit-reset": "464"
       },
-      "item_count": 25,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 26,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/ErgoMechKeyboards",
@@ -88137,11 +88485,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "994.0",
-        "x-ratelimit-reset": "58"
+        "x-ratelimit-reset": "467"
       },
-      "item_count": 14,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 15,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/MechanicalKeyboards",
@@ -88155,11 +88503,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "995.0",
-        "x-ratelimit-reset": "60"
+        "x-ratelimit-reset": "468"
       },
       "item_count": 10,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/Workspaces",
@@ -88173,11 +88521,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "992.0",
-        "x-ratelimit-reset": "56"
+        "x-ratelimit-reset": "465"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/gadgets",
@@ -88191,11 +88539,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "999.0",
-        "x-ratelimit-reset": "61"
+        "x-ratelimit-reset": "471"
       },
       "item_count": 5,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/hardware",
@@ -88209,11 +88557,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "998.0",
-        "x-ratelimit-reset": "61"
+        "x-ratelimit-reset": "471"
       },
-      "item_count": 11,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 12,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/olkb",
@@ -88227,11 +88575,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "993.0",
-        "x-ratelimit-reset": "57"
+        "x-ratelimit-reset": "466"
       },
       "item_count": 5,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/smarthome",
@@ -88245,11 +88593,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "997.0",
-        "x-ratelimit-reset": "60"
+        "x-ratelimit-reset": "470"
       },
-      "item_count": 16,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 15,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/unixporn",
@@ -88263,11 +88611,11 @@
       "error": null,
       "rate_limit": {
         "x-ratelimit-remaining": "991.0",
-        "x-ratelimit-reset": "55"
+        "x-ratelimit-reset": "465"
       },
-      "item_count": 3,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "item_count": 1,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Reddit r/wearabletech",
@@ -88281,10 +88629,10 @@
       "error": "HTTP Error 404: Not Found",
       "rate_limit": {
         "x-ratelimit-remaining": "996.0",
-        "x-ratelimit-reset": "60"
+        "x-ratelimit-reset": "468"
       },
       "item_count": 0,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
       "last_success_at": "2026-10-03T22:03:15.581084Z"
     },
     {
@@ -88297,8 +88645,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 5,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88312,8 +88660,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 12,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88327,8 +88675,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 4,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88344,8 +88692,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Work Louder",
@@ -88359,8 +88707,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "Yanko Design",
@@ -88372,8 +88720,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 6,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "source_language": "en",
       "auth_mode": "none"
     },
@@ -88389,8 +88737,8 @@
       "error": null,
       "rate_limit": {},
       "item_count": 1,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z"
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z"
     },
     {
       "source_name": "少数派",
@@ -88402,9 +88750,9 @@
       "http_status": 200,
       "error": null,
       "rate_limit": {},
-      "item_count": 4,
-      "checked_at": "2026-12-17T00:48:51.200989Z",
-      "last_success_at": "2026-12-17T00:48:51.200989Z",
+      "item_count": 3,
+      "checked_at": "2026-12-17T22:42:01.908269Z",
+      "last_success_at": "2026-12-17T22:42:01.908269Z",
       "auth_mode": "none"
     }
   ],
@@ -88423,7 +88771,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 688,
+      "seen_count_total": 691,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -88433,7 +88781,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -88501,12 +88849,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 373,
+      "seen_count_total": 375,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -88608,7 +88956,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2921,
+      "seen_count_total": 2933,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -88616,7 +88964,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -88707,7 +89055,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 0.71,
+      "velocity_7run_delta": 0.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -88751,7 +89099,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 0.14,
+      "velocity_7run_delta": 0.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -88770,7 +89118,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 693,
+      "seen_count_total": 696,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -88778,7 +89126,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -88896,7 +89244,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 688,
+      "seen_count_total": 691,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -88905,7 +89253,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -89025,13 +89373,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 192,
+      "seen_count_total": 193,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -89159,7 +89507,7 @@
           "signal_strength": 1.3
         }
       ],
-      "velocity_7run_delta": 1.0,
+      "velocity_7run_delta": 0.86,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -89291,7 +89639,7 @@
       "trend_key": "cluster:smart_home_security",
       "name": "Smart Home Security Device",
       "name_zh": "智能家居安防设备",
-      "signal_count": 25,
+      "signal_count": 26,
       "source_types": [
         "community",
         "media"
@@ -89307,15 +89655,15 @@
         "Yanko Design"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.73,
-      "max_signal_strength": 2.8,
-      "seen_count_total": 96,
+      "avg_signal_strength": 1.77,
+      "max_signal_strength": 2.9,
+      "seen_count_total": 97,
       "matched_watch_topics": [
         "big_tech_peripherals",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-11-15T23:20:28.572026Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S003",
         "S004",
@@ -89341,9 +89689,18 @@
         "S1306",
         "S1316",
         "S1512",
-        "S1557"
+        "S1557",
+        "S1796"
       ],
       "top_signals": [
+        {
+          "id": "S1796",
+          "source_name": "Reddit r/smarthome",
+          "source_type": "community",
+          "source_title": "Smart lock recommendations",
+          "source_url": "https://www.reddit.com/r/smarthome/comments/1ykba7b/smart_lock_recommendations/",
+          "signal_strength": 2.9
+        },
         {
           "id": "S003",
           "source_name": "Reddit r/smarthome",
@@ -89375,17 +89732,9 @@
           "source_title": "Video doorbell with local recording (no subscription) that actually RINGS my mechanical chime",
           "source_url": "https://www.reddit.com/r/smarthome/comments/1sy50nb/video_doorbell_with_local_recording_no/",
           "signal_strength": 2.45
-        },
-        {
-          "id": "S561",
-          "source_name": "Reddit r/smarthome",
-          "source_type": "community",
-          "source_title": "Smart interior door lock?",
-          "source_url": "https://www.reddit.com/r/smarthome/comments/1u8306i/smart_interior_door_lock/",
-          "signal_strength": 2.45
         }
       ],
-      "velocity_7run_delta": 0.0,
+      "velocity_7run_delta": 1.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -89529,7 +89878,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 534,
+      "signal_count": 537,
       "source_types": [
         "community",
         "developer",
@@ -89543,7 +89892,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.34,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1683,
+      "seen_count_total": 1690,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -89555,7 +89904,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -90090,7 +90439,10 @@
         "S1780",
         "S1784",
         "S1788",
-        "S1790"
+        "S1790",
+        "S1792",
+        "S1794",
+        "S1797"
       ],
       "top_signals": [
         {
@@ -90134,7 +90486,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 11.0,
+      "velocity_7run_delta": 11.29,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -90277,7 +90629,7 @@
           "signal_strength": 0.75
         }
       ],
-      "velocity_7run_delta": 0.14,
+      "velocity_7run_delta": 0.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -90486,7 +90838,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 818,
+      "signal_count": 821,
       "source_types": [
         "community",
         "developer",
@@ -90500,7 +90852,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.14,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1490,
+      "seen_count_total": 1497,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -90516,7 +90868,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -91335,7 +91687,10 @@
         "S1782",
         "S1785",
         "S1789",
-        "S1791"
+        "S1791",
+        "S1793",
+        "S1795",
+        "S1798"
       ],
       "top_signals": [
         {
@@ -91379,7 +91734,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 15.86,
+      "velocity_7run_delta": 14.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -91415,7 +91770,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.12,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4886,
+      "seen_count_total": 4908,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -91425,7 +91780,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -91652,7 +92007,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 3.0,
+      "velocity_7run_delta": 2.29,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -91707,12 +92062,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 25,
+      "seen_count_total": 26,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "last_seen_at": "2026-12-17T22:42:01.908269Z",
       "evidence_signal_ids": [
         "S1605"
       ],
@@ -95066,916 +95421,6 @@
     }
   ],
   "trend_runs": [
-    {
-      "run_at": "2026-10-17T21:20:30.199948Z",
-      "signal_count": 1372,
-      "cluster_count": 98,
-      "clusters": [
-        {
-          "trend_key": "ai art ceiling light",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 3.0,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai camera earbuds",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.23,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai earbuds",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai fridge",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.2,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai hearing glasses",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai music device",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai pet health monitor",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.55,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai pool cleaning robot",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai robot",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.98,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai robot pet",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai safety glasses",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai search console",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.55,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai smart glasses",
-          "signal_count": 2,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 2.3,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai smart speaker",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.3,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai spend console",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.55,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai storytelling speaker",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.7,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai translation earbuds",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.55,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai translation glasses",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.45,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai vision robot",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "ai wearable",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "ai健康监测耳机",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "cluster:ai_voice_capture",
-          "signal_count": 2,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.32,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "cluster:smart_home_security",
-          "signal_count": 23,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.78,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "controller ai",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.3,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "desk device",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 1.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "developer keyboard",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.4,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "device dictation",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 1.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "dog tracker",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "fitness tracker",
-          "signal_count": 3,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.52,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "gaming controller",
-          "signal_count": 6,
-          "source_types": [
-            "community",
-            "media",
-            "product_launch"
-          ],
-          "avg_signal_strength": 1.42,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "gaming keyboard",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "gaming monitor",
-          "signal_count": 9,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.28,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "health monitor",
-          "signal_count": 1,
-          "source_types": [
-            "product_launch"
-          ],
-          "avg_signal_strength": 2.3,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "health monitoring smart ring",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "health tracker",
-          "signal_count": 3,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.8,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "health tracking smart ring",
-          "signal_count": 4,
-          "source_types": [
-            "media",
-            "product_launch",
-            "search"
-          ],
-          "avg_signal_strength": 1.9,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "home robot",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.9,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "home security patrol robot",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.6,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "keyboard gaming",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.05,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "keyboard macro",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.75,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "keyboard modular",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.05,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "modular drone",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "modular mechanical keyboard",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.45,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "outdoor smart device",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.65,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "o耳夹式无线耳机体验",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "o降噪真无线耳机体验",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "pet tracker",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "robot vacuum",
-          "signal_count": 4,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.4,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "sleep earbuds",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "sleep tracker",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart cooking oil tracker",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.45,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart fan",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.05,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart fart wearable",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart fridge robot",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.3,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart gps tracker",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.45,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart health ring",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart home air quality monitor",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.3,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart home camera",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.3,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart home sensor",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.95,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart led monitor",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart lighting",
-          "signal_count": 2,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.82,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart multicolor ceiling light",
-          "signal_count": 2,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 2.0,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart robot",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart sensor",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "smart wearable",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.9,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "smart window shades",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.65,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "sses智能眼镜等",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.3,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "tracker ai",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "translation device",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.9,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "translation smart glasses",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 1.75,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "video camera",
-          "signal_count": 1,
-          "source_types": [
-            "crowdfunding"
-          ],
-          "avg_signal_strength": 2.35,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:agentic_edge_hardware",
-          "signal_count": 600,
-          "source_types": [
-            "community",
-            "developer",
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:ai_camera_node",
-          "signal_count": 4,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 3.1,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:ai_coding_agent_ecosystem",
-          "signal_count": 44,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.58,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:ai_model_peripherals",
-          "signal_count": 1,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.6,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:ai_recorder",
-          "signal_count": 9,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.25,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:big_tech_peripherals",
-          "signal_count": 2,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.67,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:geek_ai_productivity_hardware",
-          "signal_count": 139,
-          "source_types": [
-            "community",
-            "crowdfunding",
-            "developer",
-            "media",
-            "product_reference"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:github_ai_projects",
-          "signal_count": 3,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.8,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:hardware_intersections",
-          "signal_count": 2,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.03,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:local_ai_box",
-          "signal_count": 1,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.7,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:openclaw_hardware_bridge",
-          "signal_count": 414,
-          "source_types": [
-            "community",
-            "developer",
-            "media"
-          ],
-          "avg_signal_strength": 1.34,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "watch:robot_agent_kit",
-          "signal_count": 9,
-          "source_types": [
-            "developer"
-          ],
-          "avg_signal_strength": 2.43,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "wireless bluetooth speaker",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.45,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "wireless earbuds",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 0.75,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "wireless gaming keyboard",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "wireless hall effect keyboard",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "wireless headphones",
-          "signal_count": 3,
-          "source_types": [
-            "community",
-            "media"
-          ],
-          "avg_signal_strength": 1.42,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "wireless keyboard",
-          "signal_count": 2,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 2.4,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "wireless midi keyboard",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 3.0,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "wireless noise cancelling headphones",
-          "signal_count": 1,
-          "source_types": [
-            "community"
-          ],
-          "avg_signal_strength": 3.15,
-          "has_behavior_source": true
-        },
-        {
-          "trend_key": "官谈公司ai设备 今年年",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.3,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "小学生戴ai眼镜参加期末",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "式开放真无线耳机体验",
-          "signal_count": 2,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.07,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "的睡眠床头灯",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "跑ar 智能眼镜品类 q",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "降噪真无线耳机体验",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.0,
-          "has_behavior_source": false
-        },
-        {
-          "trend_key": "首款ai陪伴机器人 最前线",
-          "signal_count": 1,
-          "source_types": [
-            "media"
-          ],
-          "avg_signal_strength": 1.15,
-          "has_behavior_source": false
-        }
-      ]
-    },
     {
       "run_at": "2026-10-18T21:20:25.383828Z",
       "signal_count": 1379,
@@ -155052,6 +154497,1088 @@
           "has_behavior_source": false
         }
       ]
+    },
+    {
+      "run_at": "2026-12-17T22:42:01.908269Z",
+      "signal_count": 1798,
+      "cluster_count": 117,
+      "clusters": [
+        {
+          "trend_key": "4降噪真无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai art ceiling light",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 3.0,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai camera earbuds",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.23,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai earbuds",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai fan",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai fridge",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.2,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai hearing glasses",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai mechanical keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.6,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai music device",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai pet health monitor",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.55,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai pool cleaning robot",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai ring",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai robot",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.98,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai robot pet",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai safety glasses",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai search console",
+          "signal_count": 2,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.55,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai smart glasses",
+          "signal_count": 3,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.97,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai smart speaker",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai spend console",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.55,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai storytelling speaker",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.7,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai translation earbuds",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.55,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai translation glasses",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai vision robot",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "ai wearable",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "ai健康监测耳机",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "cluster:ai_voice_capture",
+          "signal_count": 2,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.32,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "cluster:smart_home_security",
+          "signal_count": 26,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.77,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "console ai",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "controller ai",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.3,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "desk device",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 1.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "desk hole keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.65,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "desk speaker",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.9,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "developer keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.4,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "device dictation",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 1.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "dictation keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 1.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "dog tracker",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "fitness tracker",
+          "signal_count": 4,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.32,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "gaming controller",
+          "signal_count": 6,
+          "source_types": [
+            "community",
+            "media",
+            "product_launch"
+          ],
+          "avg_signal_strength": 1.42,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "gaming keyboard",
+          "signal_count": 3,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "gaming monitor",
+          "signal_count": 11,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.21,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "health monitor",
+          "signal_count": 1,
+          "source_types": [
+            "product_launch"
+          ],
+          "avg_signal_strength": 2.3,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "health monitoring smart ring",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "health tracker",
+          "signal_count": 4,
+          "source_types": [
+            "crowdfunding",
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "health tracking smart ring",
+          "signal_count": 4,
+          "source_types": [
+            "media",
+            "product_launch",
+            "search"
+          ],
+          "avg_signal_strength": 1.9,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "home collection floodlight camera",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "home robot",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.9,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "home security patrol robot",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.6,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "keyboard gaming",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.05,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "keyboard macro",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.75,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "keyboard modular",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.05,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "local keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.4,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "modular drone",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "modular keyboard",
+          "signal_count": 2,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.2,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "modular mechanical keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "outdoor smart device",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.65,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "o耳夹式无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "o降噪真无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "pet tracker",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "programmable humanoid robot",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.6,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "p耳夹式无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "robot vacuum",
+          "signal_count": 5,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.33,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "sleep earbuds",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "sleep tracker",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart cooking oil tracker",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart fan",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.05,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart fart wearable",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart fridge robot",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart gps tracker",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart health ring",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart home air quality monitor",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.3,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart home camera",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart home sensor",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.95,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart led monitor",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart lighting",
+          "signal_count": 3,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.9,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart multicolor ceiling light",
+          "signal_count": 2,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 2.0,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart pickleball gaming device",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart robot",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart sensor",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "smart wearable",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.9,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "smart window shades",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.65,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "sses智能眼镜等",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "tracker ai",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "translation device",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.9,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "translation smart glasses",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 1.75,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "video camera",
+          "signal_count": 1,
+          "source_types": [
+            "crowdfunding"
+          ],
+          "avg_signal_strength": 2.35,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:agentic_edge_hardware",
+          "signal_count": 821,
+          "source_types": [
+            "community",
+            "developer",
+            "media"
+          ],
+          "avg_signal_strength": 1.14,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:ai_camera_node",
+          "signal_count": 5,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 3.03,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:ai_coding_agent_ecosystem",
+          "signal_count": 46,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.58,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:ai_model_peripherals",
+          "signal_count": 1,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.6,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:ai_recorder",
+          "signal_count": 10,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.37,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:big_tech_peripherals",
+          "signal_count": 2,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.67,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:geek_ai_productivity_hardware",
+          "signal_count": 182,
+          "source_types": [
+            "community",
+            "crowdfunding",
+            "developer",
+            "media",
+            "product_reference"
+          ],
+          "avg_signal_strength": 1.12,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:github_ai_projects",
+          "signal_count": 3,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.8,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:hardware_intersections",
+          "signal_count": 2,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.03,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:local_ai_box",
+          "signal_count": 1,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.7,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:openclaw_hardware_bridge",
+          "signal_count": 537,
+          "source_types": [
+            "community",
+            "developer",
+            "media"
+          ],
+          "avg_signal_strength": 1.34,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "watch:robot_agent_kit",
+          "signal_count": 10,
+          "source_types": [
+            "developer"
+          ],
+          "avg_signal_strength": 2.42,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless bluetooth speaker",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.45,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless earbuds",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 0.75,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "wireless gaming keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "wireless hall effect keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "wireless headphones",
+          "signal_count": 3,
+          "source_types": [
+            "community",
+            "media"
+          ],
+          "avg_signal_strength": 1.42,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless keyboard",
+          "signal_count": 2,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 2.4,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless midi keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 3.0,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless noise cancelling headphones",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 3.15,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless split keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 3.15,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "wireless touchpad keyboard",
+          "signal_count": 1,
+          "source_types": [
+            "community"
+          ],
+          "avg_signal_strength": 3.0,
+          "has_behavior_source": true
+        },
+        {
+          "trend_key": "workout headphones",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.05,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "发布ai记录耳机ear",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "官谈公司ai设备 今年年",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.3,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "小学生戴ai眼镜参加期末",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "式开放真无线耳机体验",
+          "signal_count": 2,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.07,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "的睡眠床头灯",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "耳降噪真无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "跑ar 智能眼镜品类 q",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "降噪真无线耳机体验",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.0,
+          "has_behavior_source": false
+        },
+        {
+          "trend_key": "首款ai陪伴机器人 最前线",
+          "signal_count": 1,
+          "source_types": [
+            "media"
+          ],
+          "avg_signal_strength": 1.15,
+          "has_behavior_source": false
+        }
+      ]
     }
   ],
   "market_theses": [
@@ -155098,7 +155625,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 581,
+      "signal_count": 584,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -155401,6 +155928,9 @@
         "S1788",
         "S179",
         "S1790",
+        "S1792",
+        "S1794",
+        "S1797",
         "S180",
         "S181",
         "S184",
@@ -156209,7 +156739,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 26,
+      "signal_count": 27,
       "trend_key": "cluster:smart_home_security",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -156228,6 +156758,7 @@
         "S133",
         "S1512",
         "S1557",
+        "S1796",
         "S300",
         "S377",
         "S384",
@@ -156243,6 +156774,14 @@
       ],
       "top_signals": [
         {
+          "id": "S1796",
+          "source_name": "Reddit r/smarthome",
+          "source_type": "community",
+          "source_title": "Smart lock recommendations",
+          "source_url": "https://www.reddit.com/r/smarthome/comments/1ykba7b/smart_lock_recommendations/",
+          "signal_strength": 2.9
+        },
+        {
           "id": "S003",
           "source_name": "Reddit r/smarthome",
           "source_type": "community",
@@ -156257,14 +156796,6 @@
           "source_title": "Smart lock? No smart home anything...",
           "source_url": "https://www.reddit.com/r/smarthome/comments/1u0gv31/smart_lock_no_smart_home_anything/",
           "signal_strength": 2.8
-        },
-        {
-          "id": "S995",
-          "source_name": "Reddit r/smarthome",
-          "source_type": "community",
-          "source_title": "What smart lock brand is this?",
-          "source_url": "https://www.reddit.com/r/smarthome/comments/1vvsdzl/what_smart_lock_brand_is_this/",
-          "signal_strength": 2.55
         },
         {
           "id": "S133",
@@ -156695,7 +157226,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 832,
+      "signal_count": 835,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -157157,6 +157688,9 @@
         "S1785",
         "S1789",
         "S1791",
+        "S1793",
+        "S1795",
+        "S1798",
         "S182",
         "S183",
         "S187",
@@ -159004,5 +159538,5 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     }
   ],
-  "last_updated": "2026-12-17 00:50:02"
+  "last_updated": "2026-12-17 22:43:15"
 }
