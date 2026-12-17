@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-16T08:54:18.075533Z",
+  "generated_at": "2026-12-17T00:48:51.200989Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 578,
+      "signal_count": 581,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -345,7 +345,10 @@
         "S1775",
         "S1778",
         "S1780",
+        "S1784",
+        "S1788",
         "S179",
+        "S1790",
         "S180",
         "S181",
         "S184",
@@ -733,7 +736,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 186,
+      "signal_count": 188,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -844,6 +847,8 @@
         "S1739",
         "S1751",
         "S1762",
+        "S1783",
+        "S1787",
         "S185",
         "S188",
         "S191",
@@ -1015,7 +1020,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 42,
+      "signal_count": 43,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1041,6 +1046,7 @@
         "S1696",
         "S1721",
         "S1735",
+        "S1786",
         "S236",
         "S246",
         "S293",
@@ -1081,6 +1087,14 @@
           "signal_strength": 1.3
         },
         {
+          "id": "S1786",
+          "source_name": "The Verge",
+          "source_type": "media",
+          "source_title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "signal_strength": 1.3
+        },
+        {
           "id": "S246",
           "source_name": "Reddit r/gadgets",
           "source_type": "community",
@@ -1095,14 +1109,6 @@
           "source_title": "Steam Controller",
           "source_url": "https://www.producthunt.com/products/steam-machine",
           "signal_strength": 2.3
-        },
-        {
-          "id": "S236",
-          "source_name": "The Verge",
-          "source_type": "media",
-          "source_title": "Leaked images show Microsoft’s new Xbox Cloud Gaming controller",
-          "source_url": "https://www.theverge.com/news/930502/microsoft-xbox-cloud-gaming-controller-leak",
-          "signal_strength": 0.9
         }
       ],
       "missing_evidence": [
@@ -1637,7 +1643,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 828,
+      "signal_count": 832,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2095,6 +2101,10 @@
         "S1779",
         "S178",
         "S1781",
+        "S1782",
+        "S1785",
+        "S1789",
+        "S1791",
         "S182",
         "S183",
         "S187",

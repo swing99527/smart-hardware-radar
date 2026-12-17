@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-16T08:54:18.075533Z",
+  "generated_at": "2026-12-17T00:48:51.200989Z",
   "clusters": [
     {
       "trend_key": "watch:ai_camera_node",
@@ -17,7 +17,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 685,
+      "seen_count_total": 688,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -27,7 +27,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -95,12 +95,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 371,
+      "seen_count_total": 373,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -202,7 +202,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2909,
+      "seen_count_total": 2921,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -210,7 +210,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -301,7 +301,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 0.86,
+      "velocity_7run_delta": 0.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -345,7 +345,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 0.29,
+      "velocity_7run_delta": 0.14,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -364,7 +364,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 690,
+      "seen_count_total": 693,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -372,7 +372,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -490,7 +490,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 685,
+      "seen_count_total": 688,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -499,7 +499,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -552,55 +552,6 @@
           "source_title": "Xingxun7777/Aria - Windows 本地 AI 语音输入法 — 离线语音识别，屏幕感知上下文，热词纠错，语音指令操作选区。Local AI voice typing for Windows — offline speech-to-text with screen-aware context.",
           "source_url": "https://github.com/Xingxun7777/Aria",
           "signal_strength": 2.05
-        }
-      ],
-      "velocity_7run_delta": 0.0,
-      "trend_status": "Warming",
-      "trend_reason": "behavior_signal_needs_more_confirmation"
-    },
-    {
-      "trend_key": "ai smart glasses",
-      "name": "AI Smart Glasses",
-      "name_zh": null,
-      "signal_count": 2,
-      "source_types": [
-        "community",
-        "media"
-      ],
-      "source_names": [
-        "Gizmodo",
-        "Reddit r/gadgets"
-      ],
-      "has_behavior_source": true,
-      "avg_signal_strength": 2.3,
-      "max_signal_strength": 3.3,
-      "seen_count_total": 10,
-      "matched_watch_topics": [
-        "big_tech_peripherals",
-        "hardware_intersections"
-      ],
-      "first_seen_at": "2026-06-23T21:02:05.576174Z",
-      "last_seen_at": "2026-06-30T20:59:12.512940Z",
-      "evidence_signal_ids": [
-        "S570",
-        "S586"
-      ],
-      "top_signals": [
-        {
-          "id": "S586",
-          "source_name": "Reddit r/gadgets",
-          "source_type": "community",
-          "source_title": "Meta’s New AI Smart Glasses Drop Ray-Ban Branding and Add Kylie Jenner",
-          "source_url": "https://www.reddit.com/r/gadgets/comments/1ue51wf/metas_new_ai_smart_glasses_drop_rayban_branding/",
-          "signal_strength": 3.3
-        },
-        {
-          "id": "S570",
-          "source_name": "Gizmodo",
-          "source_type": "media",
-          "source_title": "Meta’s New AI Smart Glasses Drop Ray-Ban Branding and Add Kylie Jenner - Gizmodo",
-          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeG4yUGxpUmk4ZEdoRnczbWdfSkwxZUZJZEgzNE9PUS1nRjNoeVBnWndRd09fTjlEVkZKN21ETG5SVHVraXFNRlEyYXg3cFpENmpmci1NNHBYTVJ0RXdnNUt1bGFwWGE0b0hMcG5Da0dKZXI5UXd2dGRrVF9FaThtcEUtVDJKbHliRFZseGhERkxpLUhGTHprRURTTHdvQQ?oc=5",
-          "signal_strength": 1.3
         }
       ],
       "velocity_7run_delta": 0.0,
@@ -668,13 +619,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 191,
+      "seen_count_total": 192,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -744,6 +695,65 @@
         }
       ],
       "velocity_7run_delta": 0.0,
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation"
+    },
+    {
+      "trend_key": "ai smart glasses",
+      "name": "AI Smart Glasses",
+      "name_zh": null,
+      "signal_count": 3,
+      "source_types": [
+        "community",
+        "media"
+      ],
+      "source_names": [
+        "Gizmodo",
+        "Reddit r/gadgets",
+        "The Verge"
+      ],
+      "has_behavior_source": true,
+      "avg_signal_strength": 1.97,
+      "max_signal_strength": 3.3,
+      "seen_count_total": 11,
+      "matched_watch_topics": [
+        "big_tech_peripherals",
+        "hardware_intersections"
+      ],
+      "first_seen_at": "2026-06-23T21:02:05.576174Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
+      "evidence_signal_ids": [
+        "S570",
+        "S586",
+        "S1786"
+      ],
+      "top_signals": [
+        {
+          "id": "S586",
+          "source_name": "Reddit r/gadgets",
+          "source_type": "community",
+          "source_title": "Meta’s New AI Smart Glasses Drop Ray-Ban Branding and Add Kylie Jenner",
+          "source_url": "https://www.reddit.com/r/gadgets/comments/1ue51wf/metas_new_ai_smart_glasses_drop_rayban_branding/",
+          "signal_strength": 3.3
+        },
+        {
+          "id": "S570",
+          "source_name": "Gizmodo",
+          "source_type": "media",
+          "source_title": "Meta’s New AI Smart Glasses Drop Ray-Ban Branding and Add Kylie Jenner - Gizmodo",
+          "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeG4yUGxpUmk4ZEdoRnczbWdfSkwxZUZJZEgzNE9PUS1nRjNoeVBnWndRd09fTjlEVkZKN21ETG5SVHVraXFNRlEyYXg3cFpENmpmci1NNHBYTVJ0RXdnNUt1bGFwWGE0b0hMcG5Da0dKZXI5UXd2dGRrVF9FaThtcEUtVDJKbHliRFZseGhERkxpLUhGTHprRURTTHdvQQ?oc=5",
+          "signal_strength": 1.3
+        },
+        {
+          "id": "S1786",
+          "source_name": "The Verge",
+          "source_type": "media",
+          "source_title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "signal_strength": 1.3
+        }
+      ],
+      "velocity_7run_delta": 1.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1113,7 +1123,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 531,
+      "signal_count": 534,
       "source_types": [
         "community",
         "developer",
@@ -1127,7 +1137,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.34,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1676,
+      "seen_count_total": 1683,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -1139,7 +1149,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -1671,7 +1681,10 @@
         "S1773",
         "S1775",
         "S1778",
-        "S1780"
+        "S1780",
+        "S1784",
+        "S1788",
+        "S1790"
       ],
       "top_signals": [
         {
@@ -1715,7 +1728,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 10.57,
+      "velocity_7run_delta": 11.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1858,7 +1871,7 @@
           "signal_strength": 0.75
         }
       ],
-      "velocity_7run_delta": 0.29,
+      "velocity_7run_delta": 0.14,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2067,7 +2080,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 814,
+      "signal_count": 818,
       "source_types": [
         "community",
         "developer",
@@ -2081,7 +2094,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.14,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1483,
+      "seen_count_total": 1490,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -2097,7 +2110,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -2912,7 +2925,11 @@
         "S1776",
         "S1777",
         "S1779",
-        "S1781"
+        "S1781",
+        "S1782",
+        "S1785",
+        "S1789",
+        "S1791"
       ],
       "top_signals": [
         {
@@ -2964,7 +2981,7 @@
       "trend_key": "watch:geek_ai_productivity_hardware",
       "name": "Geek AI Productivity Hardware",
       "name_zh": null,
-      "signal_count": 180,
+      "signal_count": 182,
       "source_types": [
         "community",
         "crowdfunding",
@@ -2990,9 +3007,9 @@
         "ZSA Moonlander"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.13,
+      "avg_signal_strength": 1.12,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4864,
+      "seen_count_total": 4886,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -3002,7 +3019,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -3183,7 +3200,9 @@
         "S1732",
         "S1739",
         "S1751",
-        "S1762"
+        "S1762",
+        "S1783",
+        "S1787"
       ],
       "top_signals": [
         {
@@ -3227,7 +3246,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 1.71,
+      "velocity_7run_delta": 3.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -3282,12 +3301,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 24,
+      "seen_count_total": 25,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-16T08:54:18.075533Z",
+      "last_seen_at": "2026-12-17T00:48:51.200989Z",
       "evidence_signal_ids": [
         "S1605"
       ],
