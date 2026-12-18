@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-17T22:42:01.908269Z",
+  "generated_at": "2026-12-18T22:40:22.999867Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 584,
+      "signal_count": 586,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -353,6 +353,8 @@
         "S1794",
         "S1797",
         "S180",
+        "S1800",
+        "S1803",
         "S181",
         "S184",
         "S186",
@@ -739,7 +741,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 188,
+      "signal_count": 190,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -852,6 +854,8 @@
         "S1762",
         "S1783",
         "S1787",
+        "S1802",
+        "S1808",
         "S185",
         "S188",
         "S191",
@@ -1023,7 +1027,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 43,
+      "signal_count": 44,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1050,6 +1054,7 @@
         "S1721",
         "S1735",
         "S1786",
+        "S1805",
         "S236",
         "S246",
         "S293",
@@ -1647,7 +1652,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 835,
+      "signal_count": 840,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2112,6 +2117,11 @@
         "S1793",
         "S1795",
         "S1798",
+        "S1799",
+        "S1801",
+        "S1804",
+        "S1806",
+        "S1807",
         "S182",
         "S183",
         "S187",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-17T22:42:01.908269Z",
+  "generated_at": "2026-12-18T22:40:22.999867Z",
   "clusters": [
     {
       "trend_key": "watch:ai_camera_node",
@@ -17,7 +17,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.03,
       "max_signal_strength": 3.45,
-      "seen_count_total": 691,
+      "seen_count_total": 694,
       "matched_watch_topics": [
         "ai_camera_node",
         "ai_coding_agent_ecosystem",
@@ -27,7 +27,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S064",
         "S070",
@@ -95,12 +95,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.8,
       "max_signal_strength": 2.8,
-      "seen_count_total": 375,
+      "seen_count_total": 377,
       "matched_watch_topics": [
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S008",
         "S1149",
@@ -202,7 +202,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.58,
       "max_signal_strength": 2.7,
-      "seen_count_total": 2933,
+      "seen_count_total": 2945,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -210,7 +210,7 @@
         "github_ai_projects"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S009",
         "S013",
@@ -301,7 +301,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 0.57,
+      "velocity_7run_delta": 0.43,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -364,7 +364,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.42,
       "max_signal_strength": 2.7,
-      "seen_count_total": 696,
+      "seen_count_total": 699,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "github_ai_projects",
@@ -372,7 +372,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S066",
         "S072",
@@ -490,7 +490,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.37,
       "max_signal_strength": 3.45,
-      "seen_count_total": 691,
+      "seen_count_total": 694,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "ai_recorder",
@@ -499,7 +499,7 @@
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S065",
         "S071",
@@ -619,13 +619,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 2.03,
       "max_signal_strength": 2.2,
-      "seen_count_total": 193,
+      "seen_count_total": 194,
       "matched_watch_topics": [
         "github_ai_projects",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-05-13T20:47:50.539482Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S222",
         "S482"
@@ -753,7 +753,7 @@
           "signal_strength": 1.3
         }
       ],
-      "velocity_7run_delta": 0.86,
+      "velocity_7run_delta": 0.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -903,13 +903,13 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.77,
       "max_signal_strength": 2.9,
-      "seen_count_total": 97,
+      "seen_count_total": 98,
       "matched_watch_topics": [
         "big_tech_peripherals",
         "hardware_intersections"
       ],
       "first_seen_at": "2026-04-30T22:23:43.680455Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S003",
         "S004",
@@ -980,7 +980,7 @@
           "signal_strength": 2.45
         }
       ],
-      "velocity_7run_delta": 1.0,
+      "velocity_7run_delta": 0.86,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1124,7 +1124,7 @@
       "trend_key": "watch:openclaw_hardware_bridge",
       "name": "OpenClaw Hardware Bridge",
       "name_zh": null,
-      "signal_count": 537,
+      "signal_count": 539,
       "source_types": [
         "community",
         "developer",
@@ -1138,7 +1138,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.34,
       "max_signal_strength": 2.7,
-      "seen_count_total": 1690,
+      "seen_count_total": 1698,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -1150,7 +1150,7 @@
         "robot_agent_kit"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S044",
         "S045",
@@ -1688,7 +1688,9 @@
         "S1790",
         "S1792",
         "S1794",
-        "S1797"
+        "S1797",
+        "S1800",
+        "S1803"
       ],
       "top_signals": [
         {
@@ -1732,7 +1734,7 @@
           "signal_strength": 2.55
         }
       ],
-      "velocity_7run_delta": 11.29,
+      "velocity_7run_delta": 10.57,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -1932,7 +1934,7 @@
       "trend_key": "gaming monitor",
       "name": "Gaming Monitor",
       "name_zh": null,
-      "signal_count": 11,
+      "signal_count": 12,
       "source_types": [
         "community",
         "media"
@@ -1940,19 +1942,20 @@
       "source_names": [
         "Engadget",
         "Reddit r/gadgets",
-        "The Verge"
+        "The Verge",
+        "Yanko Design"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.21,
+      "avg_signal_strength": 1.17,
       "max_signal_strength": 3.05,
-      "seen_count_total": 28,
+      "seen_count_total": 29,
       "matched_watch_topics": [
         "ai_model_peripherals",
         "big_tech_peripherals",
         "github_ai_projects"
       ],
       "first_seen_at": "2026-05-01T15:36:43.010443Z",
-      "last_seen_at": "2026-12-05T01:38:09.453445Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S011",
         "S293",
@@ -1964,7 +1967,8 @@
         "S1057",
         "S1360",
         "S1531",
-        "S1693"
+        "S1693",
+        "S1805"
       ],
       "top_signals": [
         {
@@ -2008,7 +2012,7 @@
           "signal_strength": 0.9
         }
       ],
-      "velocity_7run_delta": 0.0,
+      "velocity_7run_delta": 1.0,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2084,7 +2088,7 @@
       "trend_key": "watch:agentic_edge_hardware",
       "name": "Agentic Edge Hardware",
       "name_zh": null,
-      "signal_count": 821,
+      "signal_count": 826,
       "source_types": [
         "community",
         "developer",
@@ -2098,7 +2102,7 @@
       "has_behavior_source": true,
       "avg_signal_strength": 1.14,
       "max_signal_strength": 3.3,
-      "seen_count_total": 1497,
+      "seen_count_total": 1505,
       "matched_watch_topics": [
         "agentic_edge_hardware",
         "ai_camera_node",
@@ -2114,7 +2118,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-01T20:08:31.823442Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S052",
         "S053",
@@ -2936,7 +2940,12 @@
         "S1791",
         "S1793",
         "S1795",
-        "S1798"
+        "S1798",
+        "S1799",
+        "S1801",
+        "S1804",
+        "S1806",
+        "S1807"
       ],
       "top_signals": [
         {
@@ -2980,7 +2989,7 @@
           "signal_strength": 2.7
         }
       ],
-      "velocity_7run_delta": 14.71,
+      "velocity_7run_delta": 16.14,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -2988,7 +2997,7 @@
       "trend_key": "watch:geek_ai_productivity_hardware",
       "name": "Geek AI Productivity Hardware",
       "name_zh": null,
-      "signal_count": 182,
+      "signal_count": 184,
       "source_types": [
         "community",
         "crowdfunding",
@@ -3014,9 +3023,9 @@
         "ZSA Moonlander"
       ],
       "has_behavior_source": true,
-      "avg_signal_strength": 1.12,
+      "avg_signal_strength": 1.13,
       "max_signal_strength": 2.55,
-      "seen_count_total": 4908,
+      "seen_count_total": 4932,
       "matched_watch_topics": [
         "ai_coding_agent_ecosystem",
         "ai_model_peripherals",
@@ -3026,7 +3035,7 @@
         "workflow_plugin_hardware"
       ],
       "first_seen_at": "2026-05-04T20:20:47.994844Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S109",
         "S110",
@@ -3209,7 +3218,9 @@
         "S1751",
         "S1762",
         "S1783",
-        "S1787"
+        "S1787",
+        "S1802",
+        "S1808"
       ],
       "top_signals": [
         {
@@ -3253,7 +3264,7 @@
           "signal_strength": 2.0
         }
       ],
-      "velocity_7run_delta": 2.29,
+      "velocity_7run_delta": 3.71,
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation"
     },
@@ -3308,12 +3319,12 @@
       "has_behavior_source": true,
       "avg_signal_strength": 3.15,
       "max_signal_strength": 3.15,
-      "seen_count_total": 26,
+      "seen_count_total": 27,
       "matched_watch_topics": [
         "programmable_keyboard_ecosystem"
       ],
       "first_seen_at": "2026-11-21T23:43:45.707945Z",
-      "last_seen_at": "2026-12-17T22:42:01.908269Z",
+      "last_seen_at": "2026-12-18T22:40:22.999867Z",
       "evidence_signal_ids": [
         "S1605"
       ],
