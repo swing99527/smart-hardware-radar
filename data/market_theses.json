@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-18T22:40:22.999867Z",
+  "generated_at": "2026-12-19T21:57:15.306701Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 586,
+      "signal_count": 587,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -356,6 +356,7 @@
         "S1800",
         "S1803",
         "S181",
+        "S1810",
         "S184",
         "S186",
         "S189",
@@ -741,7 +742,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 190,
+      "signal_count": 191,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -856,6 +857,7 @@
         "S1787",
         "S1802",
         "S1808",
+        "S1809",
         "S185",
         "S188",
         "S191",
@@ -1027,7 +1029,7 @@
         "Yanko Design",
         "少数派"
       ],
-      "signal_count": 44,
+      "signal_count": 45,
       "trend_key": "gaming controller",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -1055,6 +1057,7 @@
         "S1735",
         "S1786",
         "S1805",
+        "S1812",
         "S236",
         "S246",
         "S293",
@@ -1652,7 +1655,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 840,
+      "signal_count": 843,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2122,6 +2125,9 @@
         "S1804",
         "S1806",
         "S1807",
+        "S1811",
+        "S1813",
+        "S1814",
         "S182",
         "S183",
         "S187",
