@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-20T22:12:03.808355Z",
+  "generated_at": "2026-12-22T01:15:00.251218Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 589,
+      "signal_count": 592,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -359,6 +359,9 @@
         "S1810",
         "S1815",
         "S1818",
+        "S1821",
+        "S1824",
+        "S1827",
         "S184",
         "S186",
         "S189",
@@ -1658,7 +1661,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 846,
+      "signal_count": 850,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2135,6 +2138,10 @@
         "S1819",
         "S182",
         "S1820",
+        "S1822",
+        "S1825",
+        "S1826",
+        "S1828",
         "S183",
         "S187",
         "S190",
@@ -3442,6 +3449,69 @@
     },
     {
       "id": "M024",
+      "thesis_key": "emerging_ai_ring",
+      "name": "AI Ring",
+      "name_zh": "AI Ring",
+      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
+      "hardware_form_factors": [
+        "AI Ring"
+      ],
+      "buyer_segments": [
+        "early adopters"
+      ],
+      "evidence_status": "Noise",
+      "evidence_score": 20,
+      "source_mix": {
+        "media": 1
+      },
+      "source_names": [
+        "Yanko Design"
+      ],
+      "signal_count": 2,
+      "trend_key": "ai ring",
+      "trend_status": "Noise",
+      "trend_reason": "media_only_awareness",
+      "evidence_signal_ids": [
+        "S1516",
+        "S1823"
+      ],
+      "top_signals": [
+        {
+          "id": "S1516",
+          "source_name": "Yanko Design",
+          "source_type": "media",
+          "source_title": "Aina’s AI Ring Puts an OLED Screen and Joystick on Your Finger",
+          "source_url": "https://www.yankodesign.com/2026/11/07/ainas-ai-ring-puts-an-oled-screen-and-joystick-on-your-finger/?utm_source=rss&utm_medium=rss&utm_campaign=ainas-ai-ring-puts-an-oled-screen-and-joystick-on-your-finger",
+          "signal_strength": 0.75
+        },
+        {
+          "id": "S1823",
+          "source_name": "Yanko Design",
+          "source_type": "media",
+          "source_title": "This AI Ring Concept Wants to Let Your Phone Stay in Your Bag",
+          "source_url": "https://www.yankodesign.com/2026/12/21/this-ai-ring-concept-wants-to-let-your-phone-stay-in-your-bag/?utm_source=rss&utm_medium=rss&utm_campaign=this-ai-ring-concept-wants-to-let-your-phone-stay-in-your-bag",
+          "signal_strength": 0.75
+        }
+      ],
+      "missing_evidence": [
+        "demand_behavior",
+        "market_validation",
+        "supply_chain",
+        "productization",
+        "source_diversity"
+      ],
+      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
+      "next_validation": [
+        "reddit_pain_scan",
+        "google_trends_keyword_scan",
+        "youtube_review_query",
+        "amazon_keyword_scan",
+        "amazon_competition_snapshot"
+      ],
+      "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
+    },
+    {
+      "id": "M025",
       "thesis_key": "emerging_smart_fart_wearable",
       "name": "Smart Fart Wearable",
       "name_zh": "Smart Fart Wearable",
@@ -3495,7 +3565,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M025",
+      "id": "M026",
       "thesis_key": "emerging_跑ar+智能眼镜品类，q",
       "name": "跑AR+智能眼镜品类，Q",
       "name_zh": "跑AR+智能眼镜品类，Q",
@@ -3549,7 +3619,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M026",
+      "id": "M027",
       "thesis_key": "emerging_首款ai陪伴机器人｜最前线",
       "name": "首款AI陪伴机器人｜最前线",
       "name_zh": "首款AI陪伴机器人｜最前线",
@@ -3603,7 +3673,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M027",
+      "id": "M028",
       "thesis_key": "emerging_ai_music_device",
       "name": "AI Music Device",
       "name_zh": "AI Music Device",
@@ -3657,7 +3727,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M028",
+      "id": "M029",
       "thesis_key": "emerging_smart_health_ring",
       "name": "Smart Health Ring",
       "name_zh": "Smart Health Ring",
@@ -3711,7 +3781,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M029",
+      "id": "M030",
       "thesis_key": "emerging_小学生戴ai眼镜参加期末",
       "name": "小学生戴AI眼镜参加期末",
       "name_zh": "小学生戴AI眼镜参加期末",
@@ -3765,7 +3835,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M030",
+      "id": "M031",
       "thesis_key": "emerging_”的睡眠床头灯",
       "name": "”的睡眠床头灯",
       "name_zh": "”的睡眠床头灯",
@@ -3819,7 +3889,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M031",
+      "id": "M032",
       "thesis_key": "emerging_smart_wearable",
       "name": "Smart Wearable",
       "name_zh": "Smart Wearable",
@@ -3873,7 +3943,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M032",
+      "id": "M033",
       "thesis_key": "emerging_ai_fan",
       "name": "AI Fan",
       "name_zh": "AI Fan",
@@ -3906,60 +3976,6 @@
           "source_type": "media",
           "source_title": "AI fan films have none of their low-budget predecessors’ human charm",
           "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-          "signal_strength": 0.75
-        }
-      ],
-      "missing_evidence": [
-        "demand_behavior",
-        "market_validation",
-        "supply_chain",
-        "productization",
-        "source_diversity"
-      ],
-      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
-      "next_validation": [
-        "reddit_pain_scan",
-        "google_trends_keyword_scan",
-        "youtube_review_query",
-        "amazon_keyword_scan",
-        "amazon_competition_snapshot"
-      ],
-      "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
-    },
-    {
-      "id": "M033",
-      "thesis_key": "emerging_ai_ring",
-      "name": "AI Ring",
-      "name_zh": "AI Ring",
-      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
-      "hardware_form_factors": [
-        "AI Ring"
-      ],
-      "buyer_segments": [
-        "early adopters"
-      ],
-      "evidence_status": "Noise",
-      "evidence_score": 15,
-      "source_mix": {
-        "media": 1
-      },
-      "source_names": [
-        "Yanko Design"
-      ],
-      "signal_count": 1,
-      "trend_key": "ai ring",
-      "trend_status": "Noise",
-      "trend_reason": "media_only_awareness",
-      "evidence_signal_ids": [
-        "S1516"
-      ],
-      "top_signals": [
-        {
-          "id": "S1516",
-          "source_name": "Yanko Design",
-          "source_type": "media",
-          "source_title": "Aina’s AI Ring Puts an OLED Screen and Joystick on Your Finger",
-          "source_url": "https://www.yankodesign.com/2026/11/07/ainas-ai-ring-puts-an-oled-screen-and-joystick-on-your-finger/?utm_source=rss&utm_medium=rss&utm_campaign=ainas-ai-ring-puts-an-oled-screen-and-joystick-on-your-finger",
           "signal_strength": 0.75
         }
       ],
