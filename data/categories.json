@@ -482,6 +482,45 @@
         "Auto-Discovered",
         "Evidence-Gated"
       ]
+    },
+    {
+      "id": "A013",
+      "name": "【证据聚类】AI Wearable",
+      "name_en": "AI Wearable",
+      "name_zh": null,
+      "cluster_key": "ai wearable",
+      "cluster_members": [
+        "AI Wearable"
+      ],
+      "source_title": "Your AI Note-Taker Captures what you see and hear. Builds your digital asset. - Sein listens to your life and turns it into action—automatic journals, structured memos, task lists, and reminders. All without storing recordings. It's with you, not surveilling you.",
+      "source_url": "https://www.indiegogo.com/projects/sein-pai/sein",
+      "evidence_signal_ids": [
+        "S274",
+        "S1841"
+      ],
+      "confidence": 0.76,
+      "l0_evidence": {
+        "source_types": [
+          "crowdfunding",
+          "media"
+        ],
+        "cross_source_count": 2,
+        "has_behavior_source": true,
+        "diffusion_stage": "multi_source_unclassified",
+        "avg_signal_strength": 1.62,
+        "matched_watch_topics": [
+          "hardware_intersections"
+        ],
+        "candidate_keys": [
+          "ai wearable"
+        ],
+        "l0_confidence": 0.76
+      },
+      "status": "scouted",
+      "tags": [
+        "Auto-Discovered",
+        "Evidence-Gated"
+      ]
     }
   ]
 }

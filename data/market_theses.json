@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-22T23:44:16.306807Z",
+  "generated_at": "2026-12-23T23:40:58.743258Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 594,
+      "signal_count": 595,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -364,6 +364,7 @@
         "S1827",
         "S1831",
         "S1834",
+        "S1839",
         "S184",
         "S186",
         "S189",
@@ -749,7 +750,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 192,
+      "signal_count": 194,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -866,6 +867,8 @@
         "S1808",
         "S1809",
         "S1830",
+        "S1838",
+        "S1843",
         "S185",
         "S188",
         "S191",
@@ -1664,7 +1667,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 856,
+      "signal_count": 859,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2152,6 +2155,9 @@
         "S1835",
         "S1836",
         "S1837",
+        "S1840",
+        "S1842",
+        "S1844",
         "S187",
         "S190",
         "S193",
@@ -2862,6 +2868,68 @@
     },
     {
       "id": "M013",
+      "thesis_key": "emerging_ai_wearable",
+      "name": "AI Wearable",
+      "name_zh": "AI Wearable",
+      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
+      "hardware_form_factors": [
+        "AI Wearable"
+      ],
+      "buyer_segments": [
+        "early adopters"
+      ],
+      "evidence_status": "Watch",
+      "evidence_score": 46,
+      "source_mix": {
+        "crowdfunding": 1,
+        "media": 1
+      },
+      "source_names": [
+        "Engadget",
+        "Indiegogo Tech"
+      ],
+      "signal_count": 2,
+      "trend_key": "ai wearable",
+      "trend_status": "Warming",
+      "trend_reason": "behavior_signal_needs_more_confirmation",
+      "evidence_signal_ids": [
+        "S274",
+        "S1841"
+      ],
+      "top_signals": [
+        {
+          "id": "S274",
+          "source_name": "Indiegogo Tech",
+          "source_type": "crowdfunding",
+          "source_title": "Your AI Note-Taker Captures what you see and hear. Builds your digital asset. - Sein listens to your life and turns it into action—automatic journals, structured memos, task lists, and reminders. All without storing recordings. It's with you, not surveilling you.",
+          "source_url": "https://www.indiegogo.com/projects/sein-pai/sein",
+          "signal_strength": 2.35
+        },
+        {
+          "id": "S1841",
+          "source_name": "Engadget",
+          "source_type": "media",
+          "source_title": "That AI wearable you don't like just got worse (again)",
+          "source_url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+          "signal_strength": 0.9
+        }
+      ],
+      "missing_evidence": [
+        "demand_behavior",
+        "supply_chain"
+      ],
+      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
+      "next_validation": [
+        "reddit_pain_scan",
+        "google_trends_keyword_scan",
+        "youtube_review_query",
+        "1688_alibaba_supplier_scan",
+        "fcc_bluetooth_bom_check"
+      ],
+      "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
+    },
+    {
+      "id": "M014",
       "thesis_key": "emerging_smart_window_shades",
       "name": "Smart Window Shades",
       "name_zh": "Smart Window Shades",
@@ -2914,7 +2982,7 @@
       "confidence_reason": "Watch because the thesis needs Market validation, Supply chain."
     },
     {
-      "id": "M014",
+      "id": "M015",
       "thesis_key": "emerging_smart_fan",
       "name": "Smart Fan",
       "name_zh": "Smart Fan",
@@ -2967,7 +3035,7 @@
       "confidence_reason": "Watch because the thesis needs Market validation, Supply chain."
     },
     {
-      "id": "M015",
+      "id": "M016",
       "thesis_key": "emerging_ai_search_console",
       "name": "AI Search Console",
       "name_zh": "AI Search Console",
@@ -3028,7 +3096,7 @@
       "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
     },
     {
-      "id": "M016",
+      "id": "M017",
       "thesis_key": "emerging_translation_smart_glasses",
       "name": "Translation Smart Glasses",
       "name_zh": "Translation Smart Glasses",
@@ -3081,7 +3149,7 @@
       "confidence_reason": "Watch because the thesis needs Market validation, Supply chain."
     },
     {
-      "id": "M017",
+      "id": "M018",
       "thesis_key": "emerging_ai_translation_glasses",
       "name": "AI Translation Glasses",
       "name_zh": "AI Translation Glasses",
@@ -3115,58 +3183,6 @@
           "source_title": "INMO GO3: Powerful AI Translation Glasses for All Day Wear by INMO",
           "source_url": "https://www.kickstarter.com/projects/inmo-go3-ai-glasses/everyday-wear-ai-glasses",
           "signal_strength": 2.45
-        }
-      ],
-      "missing_evidence": [
-        "demand_behavior",
-        "supply_chain",
-        "source_diversity"
-      ],
-      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
-      "next_validation": [
-        "reddit_pain_scan",
-        "google_trends_keyword_scan",
-        "youtube_review_query",
-        "1688_alibaba_supplier_scan",
-        "fcc_bluetooth_bom_check"
-      ],
-      "confidence_reason": "Watch because the thesis needs Demand behavior, Supply chain."
-    },
-    {
-      "id": "M018",
-      "thesis_key": "emerging_ai_wearable",
-      "name": "AI Wearable",
-      "name_zh": "AI Wearable",
-      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
-      "hardware_form_factors": [
-        "AI Wearable"
-      ],
-      "buyer_segments": [
-        "early adopters"
-      ],
-      "evidence_status": "Watch",
-      "evidence_score": 40,
-      "source_mix": {
-        "crowdfunding": 1
-      },
-      "source_names": [
-        "Indiegogo Tech"
-      ],
-      "signal_count": 1,
-      "trend_key": "ai wearable",
-      "trend_status": "Watch",
-      "trend_reason": "single_network_or_low_velocity",
-      "evidence_signal_ids": [
-        "S274"
-      ],
-      "top_signals": [
-        {
-          "id": "S274",
-          "source_name": "Indiegogo Tech",
-          "source_type": "crowdfunding",
-          "source_title": "Your AI Note-Taker Captures what you see and hear. Builds your digital asset. - Sein listens to your life and turns it into action—automatic journals, structured memos, task lists, and reminders. All without storing recordings. It's with you, not surveilling you.",
-          "source_url": "https://www.indiegogo.com/projects/sein-pai/sein",
-          "signal_strength": 2.35
         }
       ],
       "missing_evidence": [
