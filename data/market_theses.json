@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-24T23:22:56.400848Z",
+  "generated_at": "2026-12-25T23:21:52.608242Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 597,
+      "signal_count": 598,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -368,6 +368,7 @@
         "S184",
         "S1846",
         "S1848",
+        "S1851",
         "S186",
         "S189",
         "S192",
@@ -1669,7 +1670,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 863,
+      "signal_count": 866,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2164,6 +2165,9 @@
         "S1847",
         "S1849",
         "S1850",
+        "S1852",
+        "S1853",
+        "S1854",
         "S187",
         "S190",
         "S193",
