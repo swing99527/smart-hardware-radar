@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2026-12-27T22:48:28.720438Z",
+  "generated_at": "2026-12-29T02:15:07.845042Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 602,
+      "signal_count": 605,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -374,6 +374,9 @@
         "S1860",
         "S1864",
         "S1866",
+        "S1870",
+        "S1874",
+        "S1876",
         "S189",
         "S192",
         "S195",
@@ -757,7 +760,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 195,
+      "signal_count": 198,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -878,6 +881,9 @@
         "S1843",
         "S185",
         "S1858",
+        "S1869",
+        "S1872",
+        "S1873",
         "S188",
         "S191",
         "S205",
@@ -1400,7 +1406,7 @@
       "source_mix": {
         "community": 1,
         "crowdfunding": 2,
-        "media": 5
+        "media": 6
       },
       "source_names": [
         "Engadget",
@@ -1409,7 +1415,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 8,
+      "signal_count": 9,
       "trend_key": "outdoor smart device",
       "trend_status": "Watch",
       "trend_reason": "single_network_or_low_velocity",
@@ -1417,6 +1423,7 @@
         "S012",
         "S1017",
         "S1036",
+        "S1878",
         "S595",
         "S676",
         "S694",
@@ -1675,7 +1682,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 875,
+      "signal_count": 878,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2183,6 +2190,9 @@
         "S1867",
         "S1868",
         "S187",
+        "S1871",
+        "S1875",
+        "S1877",
         "S190",
         "S193",
         "S194",
