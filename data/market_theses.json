@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "methodology_version": "1.0",
-  "generated_at": "2027-01-01T00:09:23.649542Z",
+  "generated_at": "2027-01-02T00:31:50.468540Z",
   "theses": [
     {
       "id": "M001",
@@ -46,7 +46,7 @@
         "The Verge",
         "Yanko Design"
       ],
-      "signal_count": 610,
+      "signal_count": 613,
       "trend_key": "watch:openclaw_hardware_bridge",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -383,6 +383,9 @@
         "S1893",
         "S1896",
         "S1899",
+        "S1902",
+        "S1904",
+        "S1907",
         "S192",
         "S195",
         "S198",
@@ -765,7 +768,7 @@
         "Work Louder",
         "ZSA Moonlander"
       ],
-      "signal_count": 202,
+      "signal_count": 203,
       "trend_key": "watch:geek_ai_productivity_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -894,6 +897,7 @@
         "S1883",
         "S1892",
         "S1900",
+        "S1909",
         "S191",
         "S205",
         "S208",
@@ -1693,7 +1697,7 @@
         "Reddit Agentic Edge Hardware Search",
         "TechCrunch Hardware"
       ],
-      "signal_count": 888,
+      "signal_count": 892,
       "trend_key": "watch:agentic_edge_hardware",
       "trend_status": "Warming",
       "trend_reason": "behavior_signal_needs_more_confirmation",
@@ -2215,6 +2219,10 @@
         "S1897",
         "S1898",
         "S190",
+        "S1903",
+        "S1905",
+        "S1906",
+        "S1908",
         "S193",
         "S194",
         "S196",
@@ -3818,6 +3826,60 @@
     },
     {
       "id": "M029",
+      "thesis_key": "emerging_smart_diamond_ring",
+      "name": "Smart Diamond Ring",
+      "name_zh": "Smart Diamond Ring",
+      "job_to_be_done": "A specific hardware use case may be forming, but current evidence is too thin to name the buyer pain precisely.",
+      "hardware_form_factors": [
+        "Smart Diamond Ring"
+      ],
+      "buyer_segments": [
+        "early adopters"
+      ],
+      "evidence_status": "Noise",
+      "evidence_score": 16,
+      "source_mix": {
+        "media": 1
+      },
+      "source_names": [
+        "Yanko Design"
+      ],
+      "signal_count": 1,
+      "trend_key": "smart diamond ring",
+      "trend_status": "Noise",
+      "trend_reason": "media_only_awareness",
+      "evidence_signal_ids": [
+        "S1901"
+      ],
+      "top_signals": [
+        {
+          "id": "S1901",
+          "source_name": "Yanko Design",
+          "source_type": "media",
+          "source_title": "This Smart Diamond Ring Lets You Say “I Miss You” Without Sending a Text",
+          "source_url": "https://www.yankodesign.com/2026/12/31/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/?utm_source=rss&utm_medium=rss&utm_campaign=this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text",
+          "signal_strength": 1.0
+        }
+      ],
+      "missing_evidence": [
+        "demand_behavior",
+        "market_validation",
+        "supply_chain",
+        "productization",
+        "source_diversity"
+      ],
+      "substitution_risk": "Unknown until marketplace and buyer evidence are collected.",
+      "next_validation": [
+        "reddit_pain_scan",
+        "google_trends_keyword_scan",
+        "youtube_review_query",
+        "amazon_keyword_scan",
+        "amazon_competition_snapshot"
+      ],
+      "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
+    },
+    {
+      "id": "M030",
       "thesis_key": "emerging_smart_health_ring",
       "name": "Smart Health Ring",
       "name_zh": "Smart Health Ring",
@@ -3871,7 +3933,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M030",
+      "id": "M031",
       "thesis_key": "emerging_小学生戴ai眼镜参加期末",
       "name": "小学生戴AI眼镜参加期末",
       "name_zh": "小学生戴AI眼镜参加期末",
@@ -3925,7 +3987,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M031",
+      "id": "M032",
       "thesis_key": "emerging_”的睡眠床头灯",
       "name": "”的睡眠床头灯",
       "name_zh": "”的睡眠床头灯",
@@ -3979,7 +4041,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M032",
+      "id": "M033",
       "thesis_key": "emerging_smart_wearable",
       "name": "Smart Wearable",
       "name_zh": "Smart Wearable",
@@ -4033,7 +4095,7 @@
       "confidence_reason": "Noise because current evidence is weak, media-only, or not yet behavior-backed."
     },
     {
-      "id": "M033",
+      "id": "M034",
       "thesis_key": "emerging_ai_fan",
       "name": "AI Fan",
       "name_zh": "AI Fan",
